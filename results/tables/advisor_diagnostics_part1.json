@@ -1,0 +1,77 @@
+{
+  "sqa_ip50_seeds": [
+    {
+      "seed": 42,
+      "overall_acc": 0.8588,
+      "correct": 1910,
+      "lora": "adapter",
+      "first5": {
+        "biology": 0.9471,
+        "capitalization": 0.9394,
+        "chemistry": 0.9244,
+        "civics": 1.0,
+        "culture": 1.0
+      }
+    },
+    {
+      "seed": 43,
+      "overall_acc": 0.8593,
+      "correct": 1911,
+      "lora": "adapter",
+      "first5": {
+        "biology": 0.9471,
+        "capitalization": 0.9091,
+        "chemistry": 0.916,
+        "civics": 0.9615,
+        "culture": 1.0
+      }
+    },
+    {
+      "seed": 44,
+      "overall_acc": 0.8588,
+      "correct": 1910,
+      "lora": "adapter",
+      "first5": {
+        "biology": 0.9395,
+        "capitalization": 0.9091,
+        "chemistry": 0.8908,
+        "civics": 1.0,
+        "culture": 1.0
+      }
+    }
+  ],
+  "sqa_rep_fdr": {
+    "total_cells": 275,
+    "unadj_lt05": 24,
+    "bh_fdr_lt05": 1
+  },
+  "sql_macro_ex": {
+    "all_human": 32.78,
+    "all_llm": 32.34,
+    "coannotating_conf_b10": 33.46,
+    "coannotating_conf_b20": 33.63,
+    "coannotating_conf_b30": 33.78,
+    "coannotating_conf_b50": 33.84,
+    "consequence_greedy_b10": 33.11,
+    "consequence_greedy_b20": 34.49,
+    "consequence_greedy_b30": 33.98,
+    "consequence_greedy_b50": 34.56,
+    "consequence_ip_b10": 32.96,
+    "consequence_ip_b20": 33.47,
+    "consequence_ip_b30": 33.83,
+    "consequence_ip_b50": 33.79,
+    "highest_error_rate_b10": 33.4,
+    "highest_error_rate_b20": 33.1,
+    "highest_error_rate_b30": 32.98,
+    "highest_error_rate_b50": 32.99,
+    "random_b10": 32.76,
+    "random_b20": 33.53,
+    "random_b30": 33.41,
+    "random_b50": 33.4,
+    "student_init_test": 28.91,
+    "weakest_node_first_b10": 33.19,
+    "weakest_node_first_b20": 33.77,
+    "weakest_node_first_b30": 33.86,
+    "weakest_node_first_b50": 33.26
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "phi_transfer": {
+    "ripple_zeroshot": {
+      "spearman_flat": 0.4508,
+      "spearman_per_plan": 0.4446,
+      "damaged_auroc": 0.9318,
+      "pi90_coverage": 0.4458,
+      "mae": 0.0363
+    },
+    "uniform_error_zeroshot": {
+      "spearman_flat": 0.1365,
+      "spearman_per_plan": 0.1477,
+      "damaged_auroc": 0.6069,
+      "pi90_coverage": 0.675,
+      "mae": 0.0414
+    },
+    "alpha_qwen": 1.0792,
+    "five_shot_recal_alpha_mean": 2.5586,
+    "five_shot_recal_alpha_sd": 0.179,
+    "five_shot_recal_pi90_mean": 0.8961,
+    "five_shot_recal_pi90_sd": 0.0409
+  },
+  "sql_lam_gamma_scan_20pct": [
+    {
+      "lam": 0.5,
+      "gamma": 0.0,
+      "n_human": 107,
+      "jaccard_vs_default": 0.23,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 0.5,
+      "gamma": 0.5,
+      "n_human": 107,
+      "jaccard_vs_default": 0.23,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 0.5,
+      "gamma": 1.0,
+      "n_human": 107,
+      "jaccard_vs_default": 0.672,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 1.0,
+      "gamma": 0.0,
+      "n_human": 107,
+      "jaccard_vs_default": 0.23,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 1.0,
+      "gamma": 0.5,
+      "n_human": 107,
+      "jaccard_vs_default": 1.0,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 1.0,
+      "gamma": 1.0,
+      "n_human": 107,
+      "jaccard_vs_default": 0.672,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 2.0,
+      "gamma": 0.0,
+      "n_human": 107,
+      "jaccard_vs_default": 0.23,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 2.0,
+      "gamma": 0.5,
+      "n_human": 107,
+      "jaccard_vs_default": 1.0,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 2.0,
+      "gamma": 1.0,
+      "n_human": 107,
+      "jaccard_vs_default": 0.672,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 4.0,
+      "gamma": 0.0,
+      "n_human": 107,
+      "jaccard_vs_default": 0.23,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 4.0,
+      "gamma": 0.5,
+      "n_human": 107,
+      "jaccard_vs_default": 1.0,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    },
+    {
+      "lam": 4.0,
+      "gamma": 1.0,
+      "n_human": 107,
+      "jaccard_vs_default": 0.672,
+      "fragile_human_count": 107,
+      "fragile_total": 252
+    }
+  ]
+}

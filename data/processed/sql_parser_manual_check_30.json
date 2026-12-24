@@ -1,0 +1,350 @@
+[
+  {
+    "idx": 1,
+    "uid": "spider_train_5691",
+    "dataset": "spider",
+    "gold_sql": "SELECT count(DISTINCT dormid) FROM has_amenity",
+    "predicted_capabilities": [
+      "aggregation",
+      "distinct"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 2,
+    "uid": "spider_train_112",
+    "dataset": "spider",
+    "gold_sql": "SELECT name FROM station WHERE lat  <  37.5",
+    "predicted_capabilities": [
+      "single_table_filter"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 3,
+    "uid": "spider_train_1460",
+    "dataset": "spider",
+    "gold_sql": "SELECT T3.name FROM course AS T1 JOIN takes AS T2 ON T1.course_id  =  T2.course_id JOIN student AS T3 ON T2.id  =  T3.id WHERE T1.dept_name  =  'Statistics'",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 4,
+    "uid": "spider_train_4528",
+    "dataset": "spider",
+    "gold_sql": "SELECT t1.document_name FROM documents AS t1 JOIN document_sections AS t2 ON t1.document_code  =  t2.document_code GROUP BY t1.document_code ORDER BY count(*) DESC LIMIT 1",
+    "predicted_capabilities": [
+      "aggregation",
+      "group_by_having",
+      "order_limit",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 5,
+    "uid": "bird_train_7445",
+    "dataset": "bird",
+    "gold_sql": "SELECT T2.Name FROM WorkOrderRouting AS T1 INNER JOIN Location AS T2 ON T1.LocationID = T2.LocationID WHERE T1.WorkOrderID = 35493",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 6,
+    "uid": "bird_train_8277",
+    "dataset": "bird",
+    "gold_sql": "SELECT COUNT(DISTINCT T2.Mountain) FROM country AS T1 INNER JOIN geo_mountain AS T2 ON T1.Code = T2.Country WHERE T1.Name = 'Japan'",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "aggregation",
+      "multi_table_join",
+      "distinct"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 7,
+    "uid": "spider_train_5344",
+    "dataset": "spider",
+    "gold_sql": "SELECT avg(T1.Price) ,  T2.name FROM products AS T1 JOIN Manufacturers AS T2 ON T1.manufacturer  =  T2.code GROUP BY T2.name HAVING avg(T1.price) >= 150",
+    "predicted_capabilities": [
+      "aggregation",
+      "group_by_having",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 8,
+    "uid": "bird_train_6141",
+    "dataset": "bird",
+    "gold_sql": "SELECT first_name, last_name FROM employee ORDER BY salary ASC LIMIT 1",
+    "predicted_capabilities": [
+      "order_limit"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 9,
+    "uid": "bird_train_5662",
+    "dataset": "bird",
+    "gold_sql": "SELECT CAST(SUM(CASE WHEN T2.first_name = 'Zachery' AND T2.last_name = 'Hicks' THEN T1.weight ELSE 0 END) AS REAL) * 100 / SUM(T1.weight) FROM shipment AS T1 INNER JOIN driver AS T2 ON T1.driver_id = T2.driver_id WHERE STRFTIME('%Y', T1.ship_date) = '2016'",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "aggregation",
+      "multi_table_join",
+      "date_time_ops",
+      "conditional_expr",
+      "arithmetic_cast"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 10,
+    "uid": "spider_train_8098",
+    "dataset": "spider",
+    "gold_sql": "SELECT DISTINCT t3.journalid FROM paperkeyphrase AS t2 JOIN keyphrase AS t1 ON t2.keyphraseid  =  t1.keyphraseid JOIN paper AS t3 ON t3.paperid  =  t2.paperid WHERE t1.keyphrasename  =  \"Trophic Cascade\" AND t3.year  =  2010 GROUP BY t3.journalid;",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "group_by_having",
+      "multi_table_join",
+      "distinct"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 11,
+    "uid": "spider_train_2488",
+    "dataset": "spider",
+    "gold_sql": "SELECT T1.title ,  T1.year FROM Movie AS T1 JOIN Movie AS T2 ON T1.director  =  T2.director WHERE T1.title != T2.title",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 12,
+    "uid": "spider_train_34",
+    "dataset": "spider",
+    "gold_sql": "SELECT T2.Year ,  T1.Official_Name FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID",
+    "predicted_capabilities": [
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 13,
+    "uid": "spider_dev_827",
+    "dataset": "spider",
+    "gold_sql": "SELECT Name FROM conductor WHERE Nationality != 'USA'",
+    "predicted_capabilities": [
+      "single_table_filter"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 14,
+    "uid": "spider_train_1895",
+    "dataset": "spider",
+    "gold_sql": "SELECT school_name FROM school WHERE school_id NOT IN (SELECT school_id FROM endowment)",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "nested_subquery"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 15,
+    "uid": "spider_train_4653",
+    "dataset": "spider",
+    "gold_sql": "SELECT Fname ,  Lname FROM FACULTY WHERE sex  =  \"M\" AND Building  =  \"NEB\"",
+    "predicted_capabilities": [
+      "single_table_filter"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 16,
+    "uid": "bird_train_7035",
+    "dataset": "bird",
+    "gold_sql": "SELECT T3.FirstName, T3.MiddleName, T3.LastName, T1.JobTitle FROM Employee AS T1 INNER JOIN EmployeePayHistory AS T2 ON T1.BusinessEntityID = T2.BusinessEntityID INNER JOIN Person AS T3 ON T2.BusinessEntityID = T3.BusinessEntityID WHERE T1.MaritalStatus = 'S' AND T1.Gender = 'F' ORDER BY T2.Rate DESC LIMIT 1",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "order_limit",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 17,
+    "uid": "bird_train_1023",
+    "dataset": "bird",
+    "gold_sql": "SELECT COUNT(T1.p_id_dummy) FROM advisedBy AS T1 INNER JOIN person AS T2 ON T1.p_id = T2.p_id WHERE T2.yearsInProgram = 'Year_1' AND T2.student = 1",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "aggregation",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 18,
+    "uid": "spider_train_888",
+    "dataset": "spider",
+    "gold_sql": "SELECT count(*) FROM ARTIST WHERE artistid NOT IN(SELECT artistid FROM ALBUM)",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "aggregation",
+      "nested_subquery"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 19,
+    "uid": "bird_dev_189",
+    "dataset": "bird",
+    "gold_sql": "SELECT T3.account_id FROM client AS T1 INNER JOIN district AS T2 ON T1.district_id = T2.district_id INNER JOIN account AS T3 ON T2.district_id = T3.district_id INNER JOIN disp AS T4 ON T1.client_id = T4.client_id AND T4.account_id = T3.account_id  WHERE T1.gender = 'F' ORDER BY T1.birth_date ASC, T2.A11 ASC LIMIT 1",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "order_limit",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 20,
+    "uid": "bird_train_3128",
+    "dataset": "bird",
+    "gold_sql": "SELECT T1.acceleration, T1.cylinders, T2.model_year FROM data AS T1 INNER JOIN production AS T2 ON T1.ID = T2.ID INNER JOIN price AS T3 ON T3.ID = T2.ID ORDER BY T3.price ASC LIMIT 1",
+    "predicted_capabilities": [
+      "order_limit",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 21,
+    "uid": "spider_train_8241",
+    "dataset": "spider",
+    "gold_sql": "SELECT t2.name FROM USER AS t2 JOIN review AS t1 ON t2.user_id  =  t1.user_id GROUP BY t2.name HAVING AVG ( t1.rating )  <  3;",
+    "predicted_capabilities": [
+      "aggregation",
+      "group_by_having",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 22,
+    "uid": "spider_train_2381",
+    "dataset": "spider",
+    "gold_sql": "SELECT T2.faculty FROM campuses AS T1 JOIN faculty AS T2 ON T1.id  =  t2.campus JOIN degrees AS T3 ON T1.id  =  t3.campus AND t2.year  =  t3.year WHERE t2.year  =  2002 ORDER BY t3.degrees DESC LIMIT 1",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "order_limit",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 23,
+    "uid": "spider_train_2483",
+    "dataset": "spider",
+    "gold_sql": "SELECT name FROM Reviewer UNION SELECT title FROM Movie",
+    "predicted_capabilities": [
+      "set_operations"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 24,
+    "uid": "bird_dev_1471",
+    "dataset": "bird",
+    "gold_sql": "SELECT CAST(SUM(IIF(Currency = 'EUR', 1, 0)) AS FLOAT) / SUM(IIF(Currency = 'CZK', 1, 0)) AS ratio FROM customers",
+    "predicted_capabilities": [
+      "aggregation",
+      "conditional_expr",
+      "arithmetic_cast"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 25,
+    "uid": "spider_train_8352",
+    "dataset": "spider",
+    "gold_sql": "SELECT COUNT ( DISTINCT t5.title ) FROM organization AS t3 JOIN author AS t1 ON t3.oid  =  t1.oid JOIN writes AS t4 ON t4.aid  =  t1.aid JOIN publication AS t5 ON t4.pid  =  t5.pid JOIN conference AS t2 ON t5.cid  =  t2.cid WHERE t2.name  =  \"VLDB\" AND t3.name  =  \"University of Michigan\";",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "aggregation",
+      "multi_table_join",
+      "distinct"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 26,
+    "uid": "spider_train_5378",
+    "dataset": "spider",
+    "gold_sql": "SELECT count(*) ,  T2.product_id FROM problems AS T1 JOIN product AS T2 ON T1.product_id = T2.product_id WHERE T1.date_problem_reported > \"1986-11-13\" GROUP BY T2.product_id",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "aggregation",
+      "group_by_having",
+      "multi_table_join"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 27,
+    "uid": "bird_train_6933",
+    "dataset": "bird",
+    "gold_sql": "SELECT COUNT(DISTINCT T1.ELITEID) FROM PlayerInfo AS T1 INNER JOIN SeasonStatus AS T2 ON T1.ELITEID = T2.ELITEID WHERE T1.overallby = 'Anaheim Ducks' AND T1.draftyear = 2008 AND T2.TEAM = 'U.S. National U18 Team'",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "aggregation",
+      "multi_table_join",
+      "distinct"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 28,
+    "uid": "spider_dev_17",
+    "dataset": "spider",
+    "gold_sql": "select avg(capacity) ,  max(capacity) from stadium",
+    "predicted_capabilities": [
+      "aggregation"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 29,
+    "uid": "bird_train_2070",
+    "dataset": "bird",
+    "gold_sql": "SELECT artist FROM torrents WHERE groupYear BETWEEN 1980 AND 1982 AND releaseType LIKE 'single'",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "string_ops"
+    ],
+    "parser_fallback": false
+  },
+  {
+    "idx": 30,
+    "uid": "spider_train_7480",
+    "dataset": "spider",
+    "gold_sql": "SELECT border FROM border_info WHERE state_name IN ( SELECT state_name FROM state WHERE population  =  ( SELECT MIN ( population ) FROM state ) );",
+    "predicted_capabilities": [
+      "single_table_filter",
+      "aggregation",
+      "nested_subquery"
+    ],
+    "parser_fallback": false
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "graph_type": "structural_given_graph",
+  "domain": "text_to_sql",
+  "nodes": [
+    {
+      "id": "single_table_filter",
+      "name": "单表过滤 (WHERE)",
+      "description": "WHERE filtering predicates on base tables (comparisons, IN, BETWEEN, IS NULL, boolean logic)."
+    },
+    {
+      "id": "aggregation",
+      "name": "聚合函数 (AGG)",
+      "description": "Aggregate functions: COUNT, SUM, AVG, MIN, MAX."
+    },
+    {
+      "id": "group_by_having",
+      "name": "分组与分组后筛选 (GROUP BY / HAVING)",
+      "description": "GROUP BY and/or HAVING clauses."
+    },
+    {
+      "id": "order_limit",
+      "name": "排序与取前几条 (ORDER/LIMIT)",
+      "description": "ORDER BY and/or LIMIT clauses."
+    },
+    {
+      "id": "multi_table_join",
+      "name": "多表连接 (JOIN)",
+      "description": "Explicit JOIN or multi-table FROM comma-join."
+    },
+    {
+      "id": "nested_subquery",
+      "name": "嵌套子查询/CTE (SUBQUERY)",
+      "description": "Subqueries in WHERE/FROM/SELECT/HAVING or WITH CTEs."
+    },
+    {
+      "id": "set_operations",
+      "name": "集合运算 (SET OPS)",
+      "description": "UNION, UNION ALL, INTERSECT, EXCEPT."
+    },
+    {
+      "id": "string_ops",
+      "name": "字符串与模式匹配 (STRING)",
+      "description": "LIKE, GLOB, SUBSTR, INSTR, LOWER, UPPER, LENGTH, TRIM, REPLACE, CONCAT, ||."
+    },
+    {
+      "id": "date_time_ops",
+      "name": "日期与时间函数 (DATETIME)",
+      "description": "STRFTIME, DATE, TIME, DATETIME, JULIANDAY, YEAR, MONTH, DAY."
+    },
+    {
+      "id": "conditional_expr",
+      "name": "条件表达式 (CASE/IIF)",
+      "description": "CASE WHEN, IIF, COALESCE, IFNULL, NULLIF."
+    },
+    {
+      "id": "arithmetic_cast",
+      "name": "算术与类型转换 (ARITH/CAST)",
+      "description": "Arithmetic operators (+, -, *, /, %), CAST, ROUND, ABS."
+    },
+    {
+      "id": "distinct",
+      "name": "去重 (DISTINCT)",
+      "description": "SELECT DISTINCT or COUNT(DISTINCT ...)."
+    }
+  ],
+  "edges": [
+    {
+      "source": "single_table_filter",
+      "target": "multi_table_join",
+      "relation": "prerequisite",
+      "weight": 1.0
+    },
+    {
+      "source": "single_table_filter",
+      "target": "string_ops",
+      "relation": "co_occurrence_filter",
+      "weight": 1.0
+    },
+    {
+      "source": "single_table_filter",
+      "target": "date_time_ops",
+      "relation": "co_occurrence_filter",
+      "weight": 1.0
+    },
+    {
+      "source": "single_table_filter",
+      "target": "conditional_expr",
+      "relation": "predicate_extension",
+      "weight": 1.0
+    },
+    {
+      "source": "single_table_filter",
+      "target": "arithmetic_cast",
+      "relation": "expression_extension",
+      "weight": 1.0
+    },
+    {
+      "source": "single_table_filter",
+      "target": "nested_subquery",
+      "relation": "prerequisite",
+      "weight": 1.0
+    },
+    {
+      "source": "aggregation",
+      "target": "group_by_having",
+      "relation": "containment",
+      "weight": 1.0
+    },
+    {
+      "source": "aggregation",
+      "target": "order_limit",
+      "relation": "co_occurrence_topk",
+      "weight": 1.0
+    },
+    {
+      "source": "aggregation",
+      "target": "distinct",
+      "relation": "containment",
+      "weight": 1.0
+    },
+    {
+      "source": "aggregation",
+      "target": "arithmetic_cast",
+      "relation": "ratio_computation",
+      "weight": 1.0
+    },
+    {
+      "source": "conditional_expr",
+      "target": "aggregation",
+      "relation": "conditional_agg",
+      "weight": 1.0
+    },
+    {
+      "source": "multi_table_join",
+      "target": "nested_subquery",
+      "relation": "multi_table_composition",
+      "weight": 1.0
+    },
+    {
+      "source": "nested_subquery",
+      "target": "set_operations",
+      "relation": "multi_query_composition",
+      "weight": 1.0
+    },
+    {
+      "source": "arithmetic_cast",
+      "target": "order_limit",
+      "relation": "computed_sort",
+      "weight": 1.0
+    },
+    {
+      "source": "date_time_ops",
+      "target": "group_by_having",
+      "relation": "temporal_grouping",
+      "weight": 1.0
+    },
+    {
+      "source": "date_time_ops",
+      "target": "order_limit",
+      "relation": "temporal_ordering",
+      "weight": 1.0
+    }
+  ]
+}

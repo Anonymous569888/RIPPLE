@@ -1,0 +1,49 @@
+{
+  "domain": "scienceqa_no_image",
+  "num_topics": 25,
+  "topics": [
+    "biology",
+    "capitalization",
+    "chemistry",
+    "civics",
+    "culture",
+    "earth-science",
+    "economics",
+    "figurative-language",
+    "geography",
+    "grammar",
+    "literacy-in-science",
+    "phonological-awareness",
+    "physics",
+    "pronouns",
+    "punctuation",
+    "reading-comprehension",
+    "reference-skills",
+    "science-and-engineering-practices",
+    "units-and-measurement",
+    "us-history",
+    "verbs",
+    "vocabulary",
+    "word-study",
+    "world-history",
+    "writing-strategies"
+  ],
+  "splits": {
+    "train": {
+      "count": 6508,
+      "sha256": "3323258cb109a98b26331e319f3d311923469edfc00ae5b72f96ce74855f5cc2",
+      "path": "data/processed/scienceqa/sqa_train_noimg.jsonl"
+    },
+    "validation": {
+      "count": 2144,
+      "sha256": "a10393e4fe1b9f4be6669c5d6a2668361ae9dba5e5be280998505fee825214e1",
+      "path": "data/processed/scienceqa/sqa_validation_noimg.jsonl"
+    },
+    "test": {
+      "count": 2224,
+      "sha256": "cf2a1238a0b480e594bc89353bafa39110bb2d0d84de2f18be612d0bbfdb454b",
+      "path": "data/processed/scienceqa/sqa_test_noimg.jsonl"
+    }
+  },
+  "graph_v1_sha256": "b2a8053d8c0c15a0c762ffd81c429560ff51b7756e231e663c41ae1079183856"
+}

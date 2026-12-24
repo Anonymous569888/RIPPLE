@@ -1,0 +1,57 @@
+{
+  "n_held_out_plans": 60,
+  "models": {
+    "Fair_UniformError": {
+      "spearman_flat": 0.3402,
+      "spearman_per_plan": 0.366,
+      "damaged_auroc": 0.6318,
+      "pi90_coverage": 0.9111,
+      "mae": 0.0232
+    },
+    "Model_A_Linear": {
+      "spearman_flat": 0.7703,
+      "spearman_per_plan": 0.793,
+      "damaged_auroc": 0.9082,
+      "pi90_coverage": 0.9125,
+      "mae": 0.0149
+    },
+    "Model_B_Additive_V1_Structural": {
+      "spearman_flat": 0.7115,
+      "spearman_per_plan": 0.7301,
+      "damaged_auroc": 0.8355,
+      "pi90_coverage": 0.9278,
+      "mae": 0.0166
+    },
+    "Model_B_Additive_V2_SkillIt": {
+      "spearman_flat": 0.7041,
+      "spearman_per_plan": 0.7299,
+      "damaged_auroc": 0.8376,
+      "pi90_coverage": 0.9292,
+      "mae": 0.0167
+    },
+    "Model_C_GNN_V1_Structural": {
+      "spearman_flat": 0.7676,
+      "spearman_per_plan": 0.7914,
+      "damaged_auroc": 0.91,
+      "pi90_coverage": 0.91,
+      "mae": 0.0152,
+      "spearman_flat_std": 0.0029,
+      "spearman_per_plan_std": 0.0024,
+      "damaged_auroc_std": 0.0028,
+      "pi90_coverage_std": 0.003,
+      "mae_std": 0.0001
+    },
+    "Model_C_GNN_V2_SkillIt": {
+      "spearman_flat": 0.7715,
+      "spearman_per_plan": 0.7953,
+      "damaged_auroc": 0.9051,
+      "pi90_coverage": 0.9111,
+      "mae": 0.0152,
+      "spearman_flat_std": 0.0018,
+      "spearman_per_plan_std": 0.0012,
+      "damaged_auroc_std": 0.0016,
+      "pi90_coverage_std": 0.0032,
+      "mae_std": 0.0
+    }
+  }
+}

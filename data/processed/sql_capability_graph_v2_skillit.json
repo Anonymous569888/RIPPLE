@@ -1,0 +1,1157 @@
+{
+  "graph_type": "skill_it_estimated_graph",
+  "domain": "text_to_sql",
+  "nodes": [
+    {
+      "id": "single_table_filter",
+      "name": "单表过滤 (WHERE)",
+      "description": "WHERE filtering predicates on base tables (comparisons, IN, BETWEEN, IS NULL, boolean logic)."
+    },
+    {
+      "id": "aggregation",
+      "name": "聚合函数 (AGG)",
+      "description": "Aggregate functions: COUNT, SUM, AVG, MIN, MAX."
+    },
+    {
+      "id": "group_by_having",
+      "name": "分组与分组后筛选 (GROUP BY / HAVING)",
+      "description": "GROUP BY and/or HAVING clauses."
+    },
+    {
+      "id": "order_limit",
+      "name": "排序与取前几条 (ORDER/LIMIT)",
+      "description": "ORDER BY and/or LIMIT clauses."
+    },
+    {
+      "id": "multi_table_join",
+      "name": "多表连接 (JOIN)",
+      "description": "Explicit JOIN or multi-table FROM comma-join."
+    },
+    {
+      "id": "nested_subquery",
+      "name": "嵌套子查询/CTE (SUBQUERY)",
+      "description": "Subqueries in WHERE/FROM/SELECT/HAVING or WITH CTEs."
+    },
+    {
+      "id": "set_operations",
+      "name": "集合运算 (SET OPS)",
+      "description": "UNION, UNION ALL, INTERSECT, EXCEPT."
+    },
+    {
+      "id": "string_ops",
+      "name": "字符串与模式匹配 (STRING)",
+      "description": "LIKE, GLOB, SUBSTR, INSTR, LOWER, UPPER, LENGTH, TRIM, REPLACE, CONCAT, ||."
+    },
+    {
+      "id": "date_time_ops",
+      "name": "日期与时间函数 (DATETIME)",
+      "description": "STRFTIME, DATE, TIME, DATETIME, JULIANDAY, YEAR, MONTH, DAY."
+    },
+    {
+      "id": "conditional_expr",
+      "name": "条件表达式 (CASE/IIF)",
+      "description": "CASE WHEN, IIF, COALESCE, IFNULL, NULLIF."
+    },
+    {
+      "id": "arithmetic_cast",
+      "name": "算术与类型转换 (ARITH/CAST)",
+      "description": "Arithmetic operators (+, -, *, /, %), CAST, ROUND, ABS."
+    },
+    {
+      "id": "distinct",
+      "name": "去重 (DISTINCT)",
+      "description": "SELECT DISTINCT or COUNT(DISTINCT ...)."
+    }
+  ],
+  "edges": [
+    {
+      "source": "single_table_filter",
+      "target": "aggregation",
+      "weight": 0.027,
+      "std": 0.0081,
+      "sign": "positive"
+    },
+    {
+      "source": "single_table_filter",
+      "target": "group_by_having",
+      "weight": 0.0462,
+      "std": 0.0111,
+      "sign": "positive"
+    },
+    {
+      "source": "single_table_filter",
+      "target": "order_limit",
+      "weight": 0.0198,
+      "std": 0.0088,
+      "sign": "positive"
+    },
+    {
+      "source": "single_table_filter",
+      "target": "multi_table_join",
+      "weight": 0.024,
+      "std": 0.0096,
+      "sign": "positive"
+    },
+    {
+      "source": "single_table_filter",
+      "target": "nested_subquery",
+      "weight": -0.0444,
+      "std": 0.009,
+      "sign": "negative"
+    },
+    {
+      "source": "single_table_filter",
+      "target": "set_operations",
+      "weight": 0.1139,
+      "std": 0.0115,
+      "sign": "positive"
+    },
+    {
+      "source": "single_table_filter",
+      "target": "string_ops",
+      "weight": 0.023,
+      "std": 0.0163,
+      "sign": "positive"
+    },
+    {
+      "source": "single_table_filter",
+      "target": "date_time_ops",
+      "weight": 0.0376,
+      "std": 0.0274,
+      "sign": "positive"
+    },
+    {
+      "source": "single_table_filter",
+      "target": "arithmetic_cast",
+      "weight": 0.0364,
+      "std": 0.004,
+      "sign": "positive"
+    },
+    {
+      "source": "single_table_filter",
+      "target": "distinct",
+      "weight": -0.0402,
+      "std": 0.0102,
+      "sign": "negative"
+    },
+    {
+      "source": "aggregation",
+      "target": "single_table_filter",
+      "weight": -0.0194,
+      "std": 0.0049,
+      "sign": "negative"
+    },
+    {
+      "source": "aggregation",
+      "target": "group_by_having",
+      "weight": 0.0666,
+      "std": 0.0111,
+      "sign": "positive"
+    },
+    {
+      "source": "aggregation",
+      "target": "nested_subquery",
+      "weight": -0.0413,
+      "std": 0.025,
+      "sign": "negative"
+    },
+    {
+      "source": "aggregation",
+      "target": "set_operations",
+      "weight": -0.0812,
+      "std": 0.0304,
+      "sign": "negative"
+    },
+    {
+      "source": "aggregation",
+      "target": "string_ops",
+      "weight": 0.0805,
+      "std": 0.0293,
+      "sign": "positive"
+    },
+    {
+      "source": "aggregation",
+      "target": "date_time_ops",
+      "weight": 0.0431,
+      "std": 0.0274,
+      "sign": "positive"
+    },
+    {
+      "source": "aggregation",
+      "target": "arithmetic_cast",
+      "weight": 0.0448,
+      "std": 0.0079,
+      "sign": "positive"
+    },
+    {
+      "source": "aggregation",
+      "target": "distinct",
+      "weight": 0.1004,
+      "std": 0.0124,
+      "sign": "positive"
+    },
+    {
+      "source": "group_by_having",
+      "target": "single_table_filter",
+      "weight": -0.0341,
+      "std": 0.0163,
+      "sign": "negative"
+    },
+    {
+      "source": "group_by_having",
+      "target": "nested_subquery",
+      "weight": -0.0476,
+      "std": 0.0134,
+      "sign": "negative"
+    },
+    {
+      "source": "group_by_having",
+      "target": "set_operations",
+      "weight": 0.0569,
+      "std": 0.0115,
+      "sign": "positive"
+    },
+    {
+      "source": "group_by_having",
+      "target": "string_ops",
+      "weight": -0.0115,
+      "std": 0.0452,
+      "sign": "negative"
+    },
+    {
+      "source": "group_by_having",
+      "target": "date_time_ops",
+      "weight": 0.0215,
+      "std": 0.0152,
+      "sign": "positive"
+    },
+    {
+      "source": "group_by_having",
+      "target": "distinct",
+      "weight": 0.01,
+      "std": 0.0271,
+      "sign": "positive"
+    },
+    {
+      "source": "order_limit",
+      "target": "aggregation",
+      "weight": 0.0116,
+      "std": 0.0123,
+      "sign": "positive"
+    },
+    {
+      "source": "order_limit",
+      "target": "group_by_having",
+      "weight": 0.0496,
+      "std": 0.0134,
+      "sign": "positive"
+    },
+    {
+      "source": "order_limit",
+      "target": "nested_subquery",
+      "weight": -0.0286,
+      "std": 0.0135,
+      "sign": "negative"
+    },
+    {
+      "source": "order_limit",
+      "target": "set_operations",
+      "weight": 0.0325,
+      "std": 0.0304,
+      "sign": "positive"
+    },
+    {
+      "source": "order_limit",
+      "target": "string_ops",
+      "weight": 0.0402,
+      "std": 0.0293,
+      "sign": "positive"
+    },
+    {
+      "source": "order_limit",
+      "target": "date_time_ops",
+      "weight": 0.0108,
+      "std": 0.0076,
+      "sign": "positive"
+    },
+    {
+      "source": "order_limit",
+      "target": "conditional_expr",
+      "weight": 0.013,
+      "std": 0.0106,
+      "sign": "positive"
+    },
+    {
+      "source": "order_limit",
+      "target": "arithmetic_cast",
+      "weight": 0.028,
+      "std": 0.0079,
+      "sign": "positive"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "single_table_filter",
+      "weight": -0.0892,
+      "std": 0.0139,
+      "sign": "negative"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "aggregation",
+      "weight": -0.0852,
+      "std": 0.0116,
+      "sign": "negative"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "group_by_having",
+      "weight": -0.041,
+      "std": 0.0042,
+      "sign": "negative"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "order_limit",
+      "weight": -0.052,
+      "std": 0.0241,
+      "sign": "negative"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "nested_subquery",
+      "weight": -0.0857,
+      "std": 0.0134,
+      "sign": "negative"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "set_operations",
+      "weight": -0.1382,
+      "std": 0.0575,
+      "sign": "negative"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "string_ops",
+      "weight": 0.023,
+      "std": 0.0215,
+      "sign": "positive"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "date_time_ops",
+      "weight": -0.0107,
+      "std": 0.0076,
+      "sign": "negative"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "conditional_expr",
+      "weight": -0.0433,
+      "std": 0.0123,
+      "sign": "negative"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "arithmetic_cast",
+      "weight": 0.014,
+      "std": 0.0105,
+      "sign": "positive"
+    },
+    {
+      "source": "multi_table_join",
+      "target": "distinct",
+      "weight": -0.0683,
+      "std": 0.015,
+      "sign": "negative"
+    },
+    {
+      "source": "nested_subquery",
+      "target": "single_table_filter",
+      "weight": -0.0226,
+      "std": 0.0106,
+      "sign": "negative"
+    },
+    {
+      "source": "nested_subquery",
+      "target": "aggregation",
+      "weight": -0.0154,
+      "std": 0.0043,
+      "sign": "negative"
+    },
+    {
+      "source": "nested_subquery",
+      "target": "group_by_having",
+      "weight": -0.0239,
+      "std": 0.0087,
+      "sign": "negative"
+    },
+    {
+      "source": "nested_subquery",
+      "target": "multi_table_join",
+      "weight": -0.0759,
+      "std": 0.0185,
+      "sign": "negative"
+    },
+    {
+      "source": "nested_subquery",
+      "target": "set_operations",
+      "weight": 0.0895,
+      "std": 0.0304,
+      "sign": "positive"
+    },
+    {
+      "source": "nested_subquery",
+      "target": "string_ops",
+      "weight": 0.0402,
+      "std": 0.0081,
+      "sign": "positive"
+    },
+    {
+      "source": "nested_subquery",
+      "target": "conditional_expr",
+      "weight": 0.0173,
+      "std": 0.0061,
+      "sign": "positive"
+    },
+    {
+      "source": "nested_subquery",
+      "target": "arithmetic_cast",
+      "weight": 0.0224,
+      "std": 0.0143,
+      "sign": "positive"
+    },
+    {
+      "source": "nested_subquery",
+      "target": "distinct",
+      "weight": -0.0302,
+      "std": 0.013,
+      "sign": "negative"
+    },
+    {
+      "source": "set_operations",
+      "target": "single_table_filter",
+      "weight": -0.0308,
+      "std": 0.0064,
+      "sign": "negative"
+    },
+    {
+      "source": "set_operations",
+      "target": "aggregation",
+      "weight": -0.017,
+      "std": 0.0074,
+      "sign": "negative"
+    },
+    {
+      "source": "set_operations",
+      "target": "group_by_having",
+      "weight": 0.0325,
+      "std": 0.017,
+      "sign": "positive"
+    },
+    {
+      "source": "set_operations",
+      "target": "order_limit",
+      "weight": 0.0806,
+      "std": 0.0167,
+      "sign": "positive"
+    },
+    {
+      "source": "set_operations",
+      "target": "multi_table_join",
+      "weight": -0.0663,
+      "std": 0.0128,
+      "sign": "negative"
+    },
+    {
+      "source": "set_operations",
+      "target": "nested_subquery",
+      "weight": 0.0318,
+      "std": 0.0045,
+      "sign": "positive"
+    },
+    {
+      "source": "set_operations",
+      "target": "string_ops",
+      "weight": 0.069,
+      "std": 0.0141,
+      "sign": "positive"
+    },
+    {
+      "source": "set_operations",
+      "target": "date_time_ops",
+      "weight": -0.043,
+      "std": 0.0201,
+      "sign": "negative"
+    },
+    {
+      "source": "set_operations",
+      "target": "conditional_expr",
+      "weight": 0.0736,
+      "std": 0.0123,
+      "sign": "positive"
+    },
+    {
+      "source": "set_operations",
+      "target": "arithmetic_cast",
+      "weight": 0.0336,
+      "std": 0.0069,
+      "sign": "positive"
+    },
+    {
+      "source": "set_operations",
+      "target": "distinct",
+      "weight": -0.0562,
+      "std": 0.0114,
+      "sign": "negative"
+    },
+    {
+      "source": "string_ops",
+      "target": "single_table_filter",
+      "weight": -0.0111,
+      "std": 0.008,
+      "sign": "negative"
+    },
+    {
+      "source": "string_ops",
+      "target": "group_by_having",
+      "weight": 0.0461,
+      "std": 0.0125,
+      "sign": "positive"
+    },
+    {
+      "source": "string_ops",
+      "target": "order_limit",
+      "weight": 0.0619,
+      "std": 0.0098,
+      "sign": "positive"
+    },
+    {
+      "source": "string_ops",
+      "target": "nested_subquery",
+      "weight": 0.0413,
+      "std": 0.0119,
+      "sign": "positive"
+    },
+    {
+      "source": "string_ops",
+      "target": "set_operations",
+      "weight": 0.0732,
+      "std": 0.0199,
+      "sign": "positive"
+    },
+    {
+      "source": "string_ops",
+      "target": "date_time_ops",
+      "weight": -0.0161,
+      "std": 0.0264,
+      "sign": "negative"
+    },
+    {
+      "source": "string_ops",
+      "target": "conditional_expr",
+      "weight": 0.0216,
+      "std": 0.0122,
+      "sign": "positive"
+    },
+    {
+      "source": "string_ops",
+      "target": "arithmetic_cast",
+      "weight": 0.0476,
+      "std": 0.0338,
+      "sign": "positive"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "single_table_filter",
+      "weight": -0.0387,
+      "std": 0.0038,
+      "sign": "negative"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "aggregation",
+      "weight": -0.0346,
+      "std": 0.0035,
+      "sign": "negative"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "group_by_having",
+      "weight": 0.0171,
+      "std": 0.0169,
+      "sign": "positive"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "order_limit",
+      "weight": 0.0235,
+      "std": 0.0232,
+      "sign": "positive"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "multi_table_join",
+      "weight": 0.0118,
+      "std": 0.0075,
+      "sign": "positive"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "nested_subquery",
+      "weight": -0.0889,
+      "std": 0.0238,
+      "sign": "negative"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "set_operations",
+      "weight": -0.0243,
+      "std": 0.0199,
+      "sign": "negative"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "string_ops",
+      "weight": 0.046,
+      "std": 0.0163,
+      "sign": "positive"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "conditional_expr",
+      "weight": 0.0259,
+      "std": 0.0,
+      "sign": "positive"
+    },
+    {
+      "source": "date_time_ops",
+      "target": "arithmetic_cast",
+      "weight": 0.0644,
+      "std": 0.0079,
+      "sign": "positive"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "single_table_filter",
+      "weight": -0.0845,
+      "std": 0.0088,
+      "sign": "negative"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "aggregation",
+      "weight": -0.1094,
+      "std": 0.0144,
+      "sign": "negative"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "group_by_having",
+      "weight": -0.0376,
+      "std": 0.0121,
+      "sign": "negative"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "order_limit",
+      "weight": -0.0397,
+      "std": 0.0017,
+      "sign": "negative"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "multi_table_join",
+      "weight": -0.0179,
+      "std": 0.0092,
+      "sign": "negative"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "nested_subquery",
+      "weight": -0.1301,
+      "std": 0.009,
+      "sign": "negative"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "set_operations",
+      "weight": -0.065,
+      "std": 0.0304,
+      "sign": "negative"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "string_ops",
+      "weight": 0.0345,
+      "std": 0.0244,
+      "sign": "positive"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "arithmetic_cast",
+      "weight": 0.0448,
+      "std": 0.0173,
+      "sign": "positive"
+    },
+    {
+      "source": "conditional_expr",
+      "target": "distinct",
+      "weight": -0.0803,
+      "std": 0.0114,
+      "sign": "negative"
+    },
+    {
+      "source": "arithmetic_cast",
+      "target": "single_table_filter",
+      "weight": -0.0355,
+      "std": 0.0057,
+      "sign": "negative"
+    },
+    {
+      "source": "arithmetic_cast",
+      "target": "aggregation",
+      "weight": -0.0297,
+      "std": 0.007,
+      "sign": "negative"
+    },
+    {
+      "source": "arithmetic_cast",
+      "target": "order_limit",
+      "weight": 0.0198,
+      "std": 0.0153,
+      "sign": "positive"
+    },
+    {
+      "source": "arithmetic_cast",
+      "target": "nested_subquery",
+      "weight": -0.0762,
+      "std": 0.0,
+      "sign": "negative"
+    },
+    {
+      "source": "arithmetic_cast",
+      "target": "set_operations",
+      "weight": 0.0244,
+      "std": 0.0,
+      "sign": "positive"
+    },
+    {
+      "source": "arithmetic_cast",
+      "target": "date_time_ops",
+      "weight": 0.0538,
+      "std": 0.0201,
+      "sign": "positive"
+    },
+    {
+      "source": "arithmetic_cast",
+      "target": "distinct",
+      "weight": 0.0161,
+      "std": 0.0172,
+      "sign": "positive"
+    },
+    {
+      "source": "distinct",
+      "target": "single_table_filter",
+      "weight": -0.0735,
+      "std": 0.0067,
+      "sign": "negative"
+    },
+    {
+      "source": "distinct",
+      "target": "aggregation",
+      "weight": -0.1028,
+      "std": 0.0162,
+      "sign": "negative"
+    },
+    {
+      "source": "distinct",
+      "target": "group_by_having",
+      "weight": -0.0479,
+      "std": 0.0238,
+      "sign": "negative"
+    },
+    {
+      "source": "distinct",
+      "target": "order_limit",
+      "weight": -0.0644,
+      "std": 0.0153,
+      "sign": "negative"
+    },
+    {
+      "source": "distinct",
+      "target": "nested_subquery",
+      "weight": -0.092,
+      "std": 0.0179,
+      "sign": "negative"
+    },
+    {
+      "source": "distinct",
+      "target": "set_operations",
+      "weight": -0.0243,
+      "std": 0.0199,
+      "sign": "negative"
+    },
+    {
+      "source": "distinct",
+      "target": "string_ops",
+      "weight": 0.023,
+      "std": 0.0081,
+      "sign": "positive"
+    },
+    {
+      "source": "distinct",
+      "target": "date_time_ops",
+      "weight": -0.0322,
+      "std": 0.0132,
+      "sign": "negative"
+    },
+    {
+      "source": "distinct",
+      "target": "conditional_expr",
+      "weight": -0.0433,
+      "std": 0.0123,
+      "sign": "negative"
+    }
+  ],
+  "full_transfer_matrix_mean": [
+    [
+      -0.0001,
+      0.027,
+      0.0462,
+      0.0198,
+      0.024,
+      -0.0444,
+      0.1139,
+      0.023,
+      0.0376,
+      -0.0043,
+      0.0364,
+      -0.0402
+    ],
+    [
+      -0.0194,
+      0.0286,
+      0.0666,
+      -0.0062,
+      0.0074,
+      -0.0413,
+      -0.0812,
+      0.0805,
+      0.0431,
+      -0.0043,
+      0.0448,
+      0.1004
+    ],
+    [
+      -0.0341,
+      0.0083,
+      0.0786,
+      0.005,
+      -0.0087,
+      -0.0476,
+      0.0569,
+      -0.0115,
+      0.0215,
+      -0.0087,
+      0.0056,
+      0.01
+    ],
+    [
+      -0.0076,
+      0.0116,
+      0.0496,
+      0.0743,
+      0.0092,
+      -0.0286,
+      0.0325,
+      0.0402,
+      0.0108,
+      0.013,
+      0.028,
+      -0.002
+    ],
+    [
+      -0.0892,
+      -0.0852,
+      -0.041,
+      -0.052,
+      0.0013,
+      -0.0857,
+      -0.1382,
+      0.023,
+      -0.0107,
+      -0.0433,
+      0.014,
+      -0.0683
+    ],
+    [
+      -0.0226,
+      -0.0154,
+      -0.0239,
+      -0.005,
+      -0.0759,
+      0.0603,
+      0.0895,
+      0.0402,
+      0.0,
+      0.0173,
+      0.0224,
+      -0.0302
+    ],
+    [
+      -0.0308,
+      -0.017,
+      0.0325,
+      0.0806,
+      -0.0663,
+      0.0318,
+      0.0407,
+      0.069,
+      -0.043,
+      0.0736,
+      0.0336,
+      -0.0562
+    ],
+    [
+      -0.0111,
+      0.0,
+      0.0461,
+      0.0619,
+      -0.0035,
+      0.0413,
+      0.0732,
+      0.0173,
+      -0.0161,
+      0.0216,
+      0.0476,
+      -0.004
+    ],
+    [
+      -0.0387,
+      -0.0346,
+      0.0171,
+      0.0235,
+      0.0118,
+      -0.0889,
+      -0.0243,
+      0.046,
+      0.0645,
+      0.0259,
+      0.0644,
+      -0.002
+    ],
+    [
+      -0.0845,
+      -0.1094,
+      -0.0376,
+      -0.0397,
+      -0.0179,
+      -0.1301,
+      -0.065,
+      0.0345,
+      -0.0053,
+      -0.0,
+      0.0448,
+      -0.0803
+    ],
+    [
+      -0.0355,
+      -0.0297,
+      -0.0034,
+      0.0198,
+      0.0057,
+      -0.0762,
+      0.0244,
+      0.0058,
+      0.0538,
+      0.0043,
+      0.0476,
+      0.0161
+    ],
+    [
+      -0.0735,
+      -0.1028,
+      -0.0479,
+      -0.0644,
+      -0.0004,
+      -0.092,
+      -0.0243,
+      0.023,
+      -0.0322,
+      -0.0433,
+      -0.0057,
+      0.1285
+    ]
+  ],
+  "full_transfer_matrix_std": [
+    [
+      0.0072,
+      0.0081,
+      0.0111,
+      0.0088,
+      0.0096,
+      0.009,
+      0.0115,
+      0.0163,
+      0.0274,
+      0.0061,
+      0.004,
+      0.0102
+    ],
+    [
+      0.0049,
+      0.0041,
+      0.0111,
+      0.0172,
+      0.0065,
+      0.025,
+      0.0304,
+      0.0293,
+      0.0274,
+      0.0123,
+      0.0079,
+      0.0124
+    ],
+    [
+      0.0163,
+      0.0115,
+      0.0105,
+      0.0244,
+      0.0188,
+      0.0134,
+      0.0115,
+      0.0452,
+      0.0152,
+      0.0162,
+      0.0143,
+      0.0271
+    ],
+    [
+      0.0131,
+      0.0123,
+      0.0134,
+      0.0061,
+      0.0067,
+      0.0135,
+      0.0304,
+      0.0293,
+      0.0076,
+      0.0106,
+      0.0079,
+      0.0363
+    ],
+    [
+      0.0139,
+      0.0116,
+      0.0042,
+      0.0241,
+      0.0064,
+      0.0134,
+      0.0575,
+      0.0215,
+      0.0076,
+      0.0123,
+      0.0105,
+      0.015
+    ],
+    [
+      0.0106,
+      0.0043,
+      0.0087,
+      0.0063,
+      0.0185,
+      0.0119,
+      0.0304,
+      0.0081,
+      0.0,
+      0.0061,
+      0.0143,
+      0.013
+    ],
+    [
+      0.0064,
+      0.0074,
+      0.017,
+      0.0167,
+      0.0128,
+      0.0045,
+      0.023,
+      0.0141,
+      0.0201,
+      0.0123,
+      0.0069,
+      0.0114
+    ],
+    [
+      0.008,
+      0.0075,
+      0.0125,
+      0.0098,
+      0.0254,
+      0.0119,
+      0.0199,
+      0.0281,
+      0.0264,
+      0.0122,
+      0.0338,
+      0.0102
+    ],
+    [
+      0.0038,
+      0.0035,
+      0.0169,
+      0.0232,
+      0.0075,
+      0.0238,
+      0.0199,
+      0.0163,
+      0.0132,
+      0.0,
+      0.0079,
+      0.0124
+    ],
+    [
+      0.0088,
+      0.0144,
+      0.0121,
+      0.0017,
+      0.0092,
+      0.009,
+      0.0304,
+      0.0244,
+      0.0201,
+      0.0212,
+      0.0173,
+      0.0114
+    ],
+    [
+      0.0057,
+      0.007,
+      0.0105,
+      0.0153,
+      0.0079,
+      0.0,
+      0.0,
+      0.0215,
+      0.0201,
+      0.0123,
+      0.0079,
+      0.0172
+    ],
+    [
+      0.0067,
+      0.0162,
+      0.0238,
+      0.0153,
+      0.0031,
+      0.0179,
+      0.0199,
+      0.0081,
+      0.0132,
+      0.0123,
+      0.0105,
+      0.0252
+    ]
+  ]
+}

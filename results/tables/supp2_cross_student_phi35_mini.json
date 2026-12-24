@@ -1,0 +1,42 @@
+{
+  "student_model": "microsoft/Phi-3.5-mini-instruct",
+  "tag": "phi35_mini",
+  "base_val_ex": 0.4014,
+  "zeroshot_forecast_20plans": {
+    "spearman_flat": 0.4508,
+    "spearman_per_plan": 0.4446,
+    "damaged_auroc": 0.9318,
+    "pi90_coverage": 0.4458,
+    "mae": 0.0363
+  },
+  "zeroshot_alloc_b20_val": {
+    "all_llm": {
+      "n_seeds": 3,
+      "overall_ex_mean": 0.417,
+      "overall_ex_std": 0.0061,
+      "damaged_nodes_mean": 3.33,
+      "worst_node_ex_mean": 0.0968
+    },
+    "coannotating_conf": {
+      "n_seeds": 3,
+      "overall_ex_mean": 0.4105,
+      "overall_ex_std": 0.0054,
+      "damaged_nodes_mean": 4.33,
+      "worst_node_ex_mean": 0.0914
+    },
+    "highest_error_rate": {
+      "n_seeds": 3,
+      "overall_ex_mean": 0.4043,
+      "overall_ex_std": 0.0085,
+      "damaged_nodes_mean": 5.0,
+      "worst_node_ex_mean": 0.0699
+    },
+    "ripple_greedy_zeroshot": {
+      "n_seeds": 3,
+      "overall_ex_mean": 0.4038,
+      "overall_ex_std": 0.0113,
+      "damaged_nodes_mean": 4.0,
+      "worst_node_ex_mean": 0.0699
+    }
+  }
+}

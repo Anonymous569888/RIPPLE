@@ -1,0 +1,89 @@
+{
+  "frozen_at_milestone": "M1",
+  "split_seed": 20261124,
+  "zero_overlap_verified": true,
+  "files": {
+    "sql_pool.jsonl": {
+      "count": 17168,
+      "sha256": "73824c275595c88c910cd4d2f09eeaa6bb8fb4f769dc71e0f62fa4f930b1dee6"
+    },
+    "sql_val.jsonl": {
+      "count": 1283,
+      "sha256": "0994fbad93b00c7c9747ac4421d22d242bf84e997ed0365f73891a8436452d94"
+    },
+    "sql_test.jsonl": {
+      "count": 1282,
+      "sha256": "318102ea326b602d31a5c7fcbe8c93a3b96c6f7a640af758f9dcb902286fab1d"
+    },
+    "sql_capability_graph_v1_structural.json": {
+      "sha256": "8a64052fe50e819d2dc822ecc5f40481e932d08894d5cdb6f9b6d1e1bede6cc3"
+    }
+  },
+  "removed_pool_internal_dups": 36,
+  "removed_pool_dev_overlap": 0,
+  "node_counts": {
+    "single_table_filter": {
+      "pool": 12557,
+      "val": 931,
+      "test": 946
+    },
+    "aggregation": {
+      "pool": 7972,
+      "val": 606,
+      "test": 606
+    },
+    "group_by_having": {
+      "pool": 2854,
+      "val": 195,
+      "test": 201
+    },
+    "order_limit": {
+      "pool": 3439,
+      "val": 269,
+      "test": 277
+    },
+    "multi_table_join": {
+      "pool": 10280,
+      "val": 764,
+      "test": 781
+    },
+    "nested_subquery": {
+      "pool": 1470,
+      "val": 105,
+      "test": 101
+    },
+    "set_operations": {
+      "pool": 541,
+      "val": 41,
+      "test": 42
+    },
+    "string_ops": {
+      "pool": 916,
+      "val": 58,
+      "test": 57
+    },
+    "date_time_ops": {
+      "pool": 308,
+      "val": 62,
+      "test": 61
+    },
+    "conditional_expr": {
+      "pool": 860,
+      "val": 77,
+      "test": 71
+    },
+    "arithmetic_cast": {
+      "pool": 1329,
+      "val": 119,
+      "test": 109
+    },
+    "distinct": {
+      "pool": 2424,
+      "val": 166,
+      "test": 165
+    }
+  },
+  "nodes_below_50_in_test": [
+    "set_operations"
+  ]
+}

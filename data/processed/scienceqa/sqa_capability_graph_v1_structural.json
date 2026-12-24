@@ -1,0 +1,1332 @@
+{
+  "graph_type": "structural_given_graph",
+  "domain": "scienceqa_text_only",
+  "nodes": [
+    {
+      "id": "biology",
+      "subject": "natural science"
+    },
+    {
+      "id": "capitalization",
+      "subject": "language science"
+    },
+    {
+      "id": "chemistry",
+      "subject": "natural science"
+    },
+    {
+      "id": "civics",
+      "subject": "social science"
+    },
+    {
+      "id": "culture",
+      "subject": "social science"
+    },
+    {
+      "id": "earth-science",
+      "subject": "natural science"
+    },
+    {
+      "id": "economics",
+      "subject": "social science"
+    },
+    {
+      "id": "figurative-language",
+      "subject": "language science"
+    },
+    {
+      "id": "geography",
+      "subject": "social science"
+    },
+    {
+      "id": "grammar",
+      "subject": "language science"
+    },
+    {
+      "id": "literacy-in-science",
+      "subject": "natural science"
+    },
+    {
+      "id": "phonological-awareness",
+      "subject": "language science"
+    },
+    {
+      "id": "physics",
+      "subject": "natural science"
+    },
+    {
+      "id": "pronouns",
+      "subject": "language science"
+    },
+    {
+      "id": "punctuation",
+      "subject": "language science"
+    },
+    {
+      "id": "reading-comprehension",
+      "subject": "language science"
+    },
+    {
+      "id": "reference-skills",
+      "subject": "language science"
+    },
+    {
+      "id": "science-and-engineering-practices",
+      "subject": "natural science"
+    },
+    {
+      "id": "units-and-measurement",
+      "subject": "natural science"
+    },
+    {
+      "id": "us-history",
+      "subject": "social science"
+    },
+    {
+      "id": "verbs",
+      "subject": "language science"
+    },
+    {
+      "id": "vocabulary",
+      "subject": "language science"
+    },
+    {
+      "id": "word-study",
+      "subject": "language science"
+    },
+    {
+      "id": "world-history",
+      "subject": "social science"
+    },
+    {
+      "id": "writing-strategies",
+      "subject": "language science"
+    }
+  ],
+  "edges": [
+    {
+      "source": "biology",
+      "target": "chemistry",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "biology",
+      "target": "earth-science",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "biology",
+      "target": "literacy-in-science",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "biology",
+      "target": "physics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "biology",
+      "target": "science-and-engineering-practices",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "biology",
+      "target": "units-and-measurement",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "grammar",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "punctuation",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "capitalization",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "capitalization",
+      "target": "writing-strategies",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "chemistry",
+      "target": "biology",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "chemistry",
+      "target": "earth-science",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "chemistry",
+      "target": "literacy-in-science",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "chemistry",
+      "target": "physics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "chemistry",
+      "target": "science-and-engineering-practices",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "chemistry",
+      "target": "units-and-measurement",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "civics",
+      "target": "culture",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "civics",
+      "target": "economics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "civics",
+      "target": "geography",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "civics",
+      "target": "us-history",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "civics",
+      "target": "world-history",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "culture",
+      "target": "civics",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "culture",
+      "target": "economics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "culture",
+      "target": "geography",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "culture",
+      "target": "us-history",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "culture",
+      "target": "world-history",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "earth-science",
+      "target": "biology",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "earth-science",
+      "target": "chemistry",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "earth-science",
+      "target": "literacy-in-science",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "earth-science",
+      "target": "physics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "earth-science",
+      "target": "science-and-engineering-practices",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "earth-science",
+      "target": "units-and-measurement",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "economics",
+      "target": "civics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "economics",
+      "target": "culture",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "economics",
+      "target": "geography",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "economics",
+      "target": "us-history",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "economics",
+      "target": "world-history",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "grammar",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "punctuation",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "figurative-language",
+      "target": "writing-strategies",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "geography",
+      "target": "civics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "geography",
+      "target": "culture",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "geography",
+      "target": "economics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "geography",
+      "target": "us-history",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "geography",
+      "target": "world-history",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "punctuation",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "grammar",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "grammar",
+      "target": "writing-strategies",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "literacy-in-science",
+      "target": "biology",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "literacy-in-science",
+      "target": "chemistry",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "literacy-in-science",
+      "target": "earth-science",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "literacy-in-science",
+      "target": "physics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "literacy-in-science",
+      "target": "science-and-engineering-practices",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "literacy-in-science",
+      "target": "units-and-measurement",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "grammar",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "punctuation",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "phonological-awareness",
+      "target": "writing-strategies",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "physics",
+      "target": "biology",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "physics",
+      "target": "chemistry",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "physics",
+      "target": "earth-science",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "physics",
+      "target": "literacy-in-science",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "physics",
+      "target": "science-and-engineering-practices",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "physics",
+      "target": "units-and-measurement",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "grammar",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "punctuation",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "pronouns",
+      "target": "writing-strategies",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "punctuation",
+      "target": "capitalization",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "punctuation",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "punctuation",
+      "target": "grammar",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "punctuation",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "punctuation",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "punctuation",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "punctuation",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "punctuation",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "punctuation",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "punctuation",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "punctuation",
+      "target": "writing-strategies",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "grammar",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "punctuation",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reading-comprehension",
+      "target": "writing-strategies",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "grammar",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "punctuation",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "reference-skills",
+      "target": "writing-strategies",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "science-and-engineering-practices",
+      "target": "biology",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "science-and-engineering-practices",
+      "target": "chemistry",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "science-and-engineering-practices",
+      "target": "earth-science",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "science-and-engineering-practices",
+      "target": "literacy-in-science",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "science-and-engineering-practices",
+      "target": "physics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "science-and-engineering-practices",
+      "target": "units-and-measurement",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "units-and-measurement",
+      "target": "biology",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "units-and-measurement",
+      "target": "chemistry",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "units-and-measurement",
+      "target": "earth-science",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "units-and-measurement",
+      "target": "literacy-in-science",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "units-and-measurement",
+      "target": "physics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "units-and-measurement",
+      "target": "science-and-engineering-practices",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "us-history",
+      "target": "civics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "us-history",
+      "target": "culture",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "us-history",
+      "target": "economics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "us-history",
+      "target": "geography",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "us-history",
+      "target": "world-history",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "verbs",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "grammar",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "punctuation",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "verbs",
+      "target": "writing-strategies",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "grammar",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "punctuation",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "vocabulary",
+      "target": "writing-strategies",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "grammar",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "pronouns",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "punctuation",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "reference-skills",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "word-study",
+      "target": "writing-strategies",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "world-history",
+      "target": "civics",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "world-history",
+      "target": "culture",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "world-history",
+      "target": "economics",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "world-history",
+      "target": "geography",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "world-history",
+      "target": "us-history",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "writing-strategies",
+      "target": "capitalization",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "writing-strategies",
+      "target": "figurative-language",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "writing-strategies",
+      "target": "grammar",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "writing-strategies",
+      "target": "phonological-awareness",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "writing-strategies",
+      "target": "pronouns",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "writing-strategies",
+      "target": "punctuation",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "writing-strategies",
+      "target": "reading-comprehension",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "writing-strategies",
+      "target": "reference-skills",
+      "relation": "same_category",
+      "weight": 1.0
+    },
+    {
+      "source": "writing-strategies",
+      "target": "verbs",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "writing-strategies",
+      "target": "vocabulary",
+      "relation": "same_subject",
+      "weight": 0.5
+    },
+    {
+      "source": "writing-strategies",
+      "target": "word-study",
+      "relation": "same_subject",
+      "weight": 0.5
+    }
+  ]
+}

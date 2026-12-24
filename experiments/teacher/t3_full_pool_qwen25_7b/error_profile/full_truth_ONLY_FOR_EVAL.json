@@ -1,0 +1,174 @@
+{
+  "WARNING": "FULL GROUND-TRUTH ERROR PROFILE — NEVER PASS TO CONSEQUENCE MODELS",
+  "num_records": 17168,
+  "profile": {
+    "single_table_filter": {
+      "count": 12557,
+      "error_rate": 0.4459,
+      "accuracy": 0.5541,
+      "error_type_rates": {
+        "syntax_error": 0.016,
+        "schema_error": 0.1367,
+        "function_error": 0.0053,
+        "runtime_error": 0.0025,
+        "timeout": 0.0061,
+        "empty_result": 0.0603,
+        "wrong_result": 0.2028
+      }
+    },
+    "aggregation": {
+      "count": 7972,
+      "error_rate": 0.4296,
+      "accuracy": 0.5704,
+      "error_type_rates": {
+        "syntax_error": 0.0148,
+        "schema_error": 0.1207,
+        "function_error": 0.0073,
+        "runtime_error": 0.006,
+        "timeout": 0.0031,
+        "empty_result": 0.0211,
+        "wrong_result": 0.2534
+      }
+    },
+    "group_by_having": {
+      "count": 2854,
+      "error_rate": 0.486,
+      "accuracy": 0.514,
+      "error_type_rates": {
+        "syntax_error": 0.0179,
+        "schema_error": 0.1146,
+        "function_error": 0.0056,
+        "runtime_error": 0.0077,
+        "timeout": 0.0063,
+        "empty_result": 0.0431,
+        "wrong_result": 0.2877
+      }
+    },
+    "order_limit": {
+      "count": 3439,
+      "error_rate": 0.4623,
+      "accuracy": 0.5377,
+      "error_type_rates": {
+        "syntax_error": 0.0137,
+        "schema_error": 0.1375,
+        "function_error": 0.0038,
+        "runtime_error": 0.0055,
+        "timeout": 0.0032,
+        "empty_result": 0.048,
+        "wrong_result": 0.2489
+      }
+    },
+    "multi_table_join": {
+      "count": 10280,
+      "error_rate": 0.5066,
+      "accuracy": 0.4934,
+      "error_type_rates": {
+        "syntax_error": 0.0164,
+        "schema_error": 0.1639,
+        "function_error": 0.0055,
+        "runtime_error": 0.0036,
+        "timeout": 0.0066,
+        "empty_result": 0.059,
+        "wrong_result": 0.2338
+      }
+    },
+    "nested_subquery": {
+      "count": 1470,
+      "error_rate": 0.4259,
+      "accuracy": 0.5741,
+      "error_type_rates": {
+        "syntax_error": 0.0286,
+        "schema_error": 0.1116,
+        "function_error": 0.0034,
+        "runtime_error": 0.0088,
+        "timeout": 0.0054,
+        "empty_result": 0.0517,
+        "wrong_result": 0.2048
+      }
+    },
+    "set_operations": {
+      "count": 541,
+      "error_rate": 0.4769,
+      "accuracy": 0.5231,
+      "error_type_rates": {
+        "syntax_error": 0.0037,
+        "schema_error": 0.0684,
+        "function_error": 0.0055,
+        "runtime_error": 0.0037,
+        "timeout": 0.0,
+        "empty_result": 0.1312,
+        "wrong_result": 0.2606
+      }
+    },
+    "string_ops": {
+      "count": 916,
+      "error_rate": 0.583,
+      "accuracy": 0.417,
+      "error_type_rates": {
+        "syntax_error": 0.0229,
+        "schema_error": 0.1736,
+        "function_error": 0.0142,
+        "runtime_error": 0.0033,
+        "timeout": 0.0109,
+        "empty_result": 0.0775,
+        "wrong_result": 0.2566
+      }
+    },
+    "date_time_ops": {
+      "count": 308,
+      "error_rate": 0.7143,
+      "accuracy": 0.2857,
+      "error_type_rates": {
+        "syntax_error": 0.0519,
+        "schema_error": 0.237,
+        "function_error": 0.1266,
+        "runtime_error": 0.0065,
+        "timeout": 0.013,
+        "empty_result": 0.0292,
+        "wrong_result": 0.2468
+      }
+    },
+    "conditional_expr": {
+      "count": 860,
+      "error_rate": 0.6791,
+      "accuracy": 0.3209,
+      "error_type_rates": {
+        "syntax_error": 0.0244,
+        "schema_error": 0.2349,
+        "function_error": 0.0209,
+        "runtime_error": 0.007,
+        "timeout": 0.0023,
+        "empty_result": 0.0186,
+        "wrong_result": 0.364
+      }
+    },
+    "arithmetic_cast": {
+      "count": 1329,
+      "error_rate": 0.7562,
+      "accuracy": 0.2438,
+      "error_type_rates": {
+        "syntax_error": 0.0331,
+        "schema_error": 0.2363,
+        "function_error": 0.0293,
+        "runtime_error": 0.0211,
+        "timeout": 0.0105,
+        "empty_result": 0.0436,
+        "wrong_result": 0.3687
+      }
+    },
+    "distinct": {
+      "count": 2424,
+      "error_rate": 0.4352,
+      "accuracy": 0.5648,
+      "error_type_rates": {
+        "syntax_error": 0.0087,
+        "schema_error": 0.1167,
+        "function_error": 0.0029,
+        "runtime_error": 0.0074,
+        "timeout": 0.0144,
+        "empty_result": 0.0479,
+        "wrong_result": 0.2153
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Fair_UniformError": {
+    "spearman_flat": 0.0511,
+    "spearman_per_plan": 0.0274,
+    "damaged_auroc": 0.5072,
+    "pi90_coverage": 0.625,
+    "mae": 0.0319
+  },
+  "Model_A_Linear": {
+    "spearman_flat": 0.6796,
+    "spearman_per_plan": 0.6818,
+    "damaged_auroc": 0.84,
+    "pi90_coverage": 0.9028,
+    "mae": 0.022
+  },
+  "Model_B_Additive": {
+    "spearman_flat": 0.4778,
+    "spearman_per_plan": 0.4312,
+    "damaged_auroc": 0.7146,
+    "pi90_coverage": 0.9375,
+    "mae": 0.0295
+  },
+  "Model_C_GNN": {
+    "spearman_flat": 0.8178,
+    "spearman_per_plan": 0.8295,
+    "damaged_auroc": 0.9227,
+    "pi90_coverage": 0.9,
+    "mae": 0.0173
+  }
+}

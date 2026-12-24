@@ -1,0 +1,121 @@
+{
+  "sql_join_mechanism": {
+    "all_join_n": 522,
+    "all_join_t_subq_pct": 31.2,
+    "all_join_g_subq_pct": 20.9,
+    "jn_n": 71,
+    "jn_t_subq": 36,
+    "jn_g_subq": 71,
+    "jn_t_ex_pct": 33.8,
+    "jo_n": 127,
+    "jo_t_ord": 107,
+    "jo_g_ord": 124,
+    "jo_t_ex_pct": 42.5
+  },
+  "sql_damage_sensitivity": {
+    "all_human": {
+      "strict_mean": 1.4,
+      "gt1pp_mean": 1.2
+    },
+    "all_llm": {
+      "strict_mean": 2.2,
+      "gt1pp_mean": 1.8
+    },
+    "coannotating_conf_b10": {
+      "strict_mean": 1.0,
+      "gt1pp_mean": 0.8
+    },
+    "coannotating_conf_b20": {
+      "strict_mean": 0.6,
+      "gt1pp_mean": 0.2
+    },
+    "coannotating_conf_b30": {
+      "strict_mean": 0.6,
+      "gt1pp_mean": 0.4
+    },
+    "coannotating_conf_b50": {
+      "strict_mean": 0.4,
+      "gt1pp_mean": 0.4
+    },
+    "consequence_greedy_b10": {
+      "strict_mean": 1.2,
+      "gt1pp_mean": 1.0
+    },
+    "consequence_greedy_b20": {
+      "strict_mean": 0.2,
+      "gt1pp_mean": 0.0
+    },
+    "consequence_greedy_b30": {
+      "strict_mean": 0.6,
+      "gt1pp_mean": 0.4
+    },
+    "consequence_greedy_b50": {
+      "strict_mean": 0.0,
+      "gt1pp_mean": 0.0
+    },
+    "consequence_ip_b10": {
+      "strict_mean": 1.4,
+      "gt1pp_mean": 1.2
+    },
+    "consequence_ip_b20": {
+      "strict_mean": 1.2,
+      "gt1pp_mean": 0.8
+    },
+    "consequence_ip_b30": {
+      "strict_mean": 0.6,
+      "gt1pp_mean": 0.4
+    },
+    "consequence_ip_b50": {
+      "strict_mean": 1.0,
+      "gt1pp_mean": 0.6
+    },
+    "highest_error_rate_b10": {
+      "strict_mean": 0.8,
+      "gt1pp_mean": 0.4
+    },
+    "highest_error_rate_b20": {
+      "strict_mean": 0.4,
+      "gt1pp_mean": 0.2
+    },
+    "highest_error_rate_b30": {
+      "strict_mean": 0.4,
+      "gt1pp_mean": 0.4
+    },
+    "highest_error_rate_b50": {
+      "strict_mean": 0.4,
+      "gt1pp_mean": 0.2
+    },
+    "random_b10": {
+      "strict_mean": 1.8,
+      "gt1pp_mean": 1.2
+    },
+    "random_b20": {
+      "strict_mean": 1.6,
+      "gt1pp_mean": 1.4
+    },
+    "random_b30": {
+      "strict_mean": 1.2,
+      "gt1pp_mean": 0.8
+    },
+    "random_b50": {
+      "strict_mean": 1.0,
+      "gt1pp_mean": 0.6
+    },
+    "weakest_node_first_b10": {
+      "strict_mean": 1.2,
+      "gt1pp_mean": 0.8
+    },
+    "weakest_node_first_b20": {
+      "strict_mean": 0.4,
+      "gt1pp_mean": 0.2
+    },
+    "weakest_node_first_b30": {
+      "strict_mean": 0.0,
+      "gt1pp_mean": 0.0
+    },
+    "weakest_node_first_b50": {
+      "strict_mean": 0.2,
+      "gt1pp_mean": 0.2
+    }
+  }
+}

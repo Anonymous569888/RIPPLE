@@ -1,0 +1,152 @@
+{
+  "description": "Paired plan-level cluster bootstrap (10,000 resamples) and Wilcoxon signed-rank tests for H1 (read-only CPU).",
+  "sql_60plans": {
+    "n_plans": 60,
+    "n_plan_node_pairs": 720,
+    "n_bootstrap": 10000,
+    "RIPPLE_V2_vs_Uniform": {
+      "rho_flat": {
+        "delta": 0.4331,
+        "ci95_low": 0.3799,
+        "ci95_high": 0.4843,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0
+      },
+      "rho_plan": {
+        "delta": 0.4282,
+        "ci95_low": 0.3733,
+        "ci95_high": 0.4819,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0,
+        "wilcoxon_stat": 11.0,
+        "wilcoxon_p_two_sided": 2.833e-11
+      },
+      "auroc": {
+        "delta": 0.2757,
+        "ci95_low": 0.2269,
+        "ci95_high": 0.3191,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0
+      }
+    },
+    "RIPPLE_V1_vs_Uniform": {
+      "rho_flat": {
+        "delta": 0.4284,
+        "ci95_low": 0.3741,
+        "ci95_high": 0.4807,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0
+      },
+      "rho_plan": {
+        "delta": 0.4266,
+        "ci95_low": 0.3711,
+        "ci95_high": 0.4808,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0,
+        "wilcoxon_stat": 10.0,
+        "wilcoxon_p_two_sided": 3.983e-11
+      },
+      "auroc": {
+        "delta": 0.2817,
+        "ci95_low": 0.2328,
+        "ci95_high": 0.3268,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0
+      }
+    },
+    "RIPPLE_V2_vs_Linear": {
+      "rho_flat": {
+        "delta": 0.0031,
+        "ci95_low": -0.0042,
+        "ci95_high": 0.0097,
+        "p_boot_two_sided": 0.3896,
+        "frac_positive": 0.8052
+      },
+      "rho_plan": {
+        "delta": 0.0013,
+        "ci95_low": -0.0075,
+        "ci95_high": 0.0104,
+        "p_boot_two_sided": 0.7734,
+        "frac_positive": 0.6133,
+        "wilcoxon_stat": 208.0,
+        "wilcoxon_p_two_sided": 0.837
+      },
+      "auroc": {
+        "delta": -0.0007,
+        "ci95_low": -0.0152,
+        "ci95_high": 0.0122,
+        "p_boot_two_sided": 0.9598,
+        "frac_positive": 0.4791
+      }
+    }
+  },
+  "scienceqa_12plans": {
+    "n_plans": 12,
+    "n_plan_node_pairs": 144,
+    "n_bootstrap": 10000,
+    "reproduced_check": {
+      "Uniform_rho_auc": [
+        0.0511,
+        0.5072
+      ],
+      "Linear_rho_auc": [
+        0.6796,
+        0.84
+      ],
+      "RIPPLE_V1_ens_rho_auc": [
+        0.8184,
+        0.9241
+      ]
+    },
+    "RIPPLE_V1_vs_Uniform": {
+      "rho_flat": {
+        "delta": 0.7674,
+        "ci95_low": 0.6652,
+        "ci95_high": 0.8847,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0
+      },
+      "rho_plan": {
+        "delta": 0.8001,
+        "ci95_low": 0.6917,
+        "ci95_high": 0.926,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0,
+        "wilcoxon_stat": 0.0,
+        "wilcoxon_p_two_sided": 0.0004883
+      },
+      "auroc": {
+        "delta": 0.4169,
+        "ci95_low": 0.3421,
+        "ci95_high": 0.4871,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0
+      }
+    },
+    "RIPPLE_V1_vs_Linear": {
+      "rho_flat": {
+        "delta": 0.1388,
+        "ci95_low": 0.085,
+        "ci95_high": 0.1955,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0
+      },
+      "rho_plan": {
+        "delta": 0.1457,
+        "ci95_low": 0.0868,
+        "ci95_high": 0.2075,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0,
+        "wilcoxon_stat": 1.0,
+        "wilcoxon_p_two_sided": 0.0009766
+      },
+      "auroc": {
+        "delta": 0.0841,
+        "ci95_low": 0.0391,
+        "ci95_high": 0.1275,
+        "p_boot_two_sided": 0.0001,
+        "frac_positive": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "sqa_ip50_seeds": [
+    {
+      "path": "experiments/scienceqa/allocation_test/evals/sqa_alloc_consequence_ip_b50_s42/summary.json",
+      "overall_acc": 0.8588,
+      "sample_topics": {}
+    },
+    {
+      "path": "experiments/scienceqa/allocation_test/evals/sqa_alloc_consequence_ip_b50_s43/summary.json",
+      "overall_acc": 0.8593,
+      "sample_topics": {}
+    },
+    {
+      "path": "experiments/scienceqa/allocation_test/evals/sqa_alloc_consequence_ip_b50_s44/summary.json",
+      "overall_acc": 0.8588,
+      "sample_topics": {}
+    }
+  ],
+  "sql_teacher_ex_excl_reffail": {
+    "correct": 9947,
+    "denom": 16954,
+    "ex_pct": 58.67,
+    "err_pct": 41.33
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "schema_version": "0.9.0",
+  "revision": 1,
+  "variables": [
+    {
+      "id": "allocation_algorithms",
+      "category": "allocation",
+      "authority": "taskbook_required",
+      "value": [
+        "greedy_allocation",
+        "integer_programming_allocation"
+      ],
+      "source": "taskbook/research_task.md#5.6,T7",
+      "status": "locked"
+    },
+    {
+      "id": "budget_tiers",
+      "category": "parameter",
+      "authority": "user_confirmed",
+      "value": [
+        0.1,
+        0.2,
+        0.3,
+        0.5
+      ],
+      "source": "Experiment Control Packet v1 (confirmed 2026-11-24)",
+      "status": "confirmed"
+    },
+    {
+      "id": "capability_graph_versions",
+      "category": "capability_graph",
+      "authority": "taskbook_required",
+      "value": [
+        "structural_given_graph",
+        "skill_it_estimated_graph"
+      ],
+      "source": "taskbook/research_task.md#5.2",
+      "status": "locked"
+    },
+    {
+      "id": "consequence_gnn_architecture",
+      "category": "models",
+      "authority": "user_confirmed",
+      "value": "Lightweight 2-layer GATv2 / GraphSAGE with heteroscedastic Gaussian/quantile distributional head (<1M params), validated & calibrated on validation set",
+      "source": "Experiment Control Packet v1 (confirmed 2026-11-24)",
+      "status": "confirmed"
+    },
+    {
+      "id": "consequence_model_versions",
+      "category": "models",
+      "authority": "taskbook_required",
+      "value": [
+        "A_linear_surrogate",
+        "B_additive_decomposed",
+        "C_capability_graph_gnn"
+      ],
+      "source": "taskbook/research_task.md#5.5",
+      "status": "locked"
+    },
+    {
+      "id": "error_profile_sample_sizes_m",
+      "category": "parameter",
+      "authority": "user_confirmed",
+      "value": [
+        10,
+        25,
+        50
+      ],
+      "source": "Experiment Control Packet v1 (confirmed 2026-11-24)",
+      "status": "confirmed"
+    },
+    {
+      "id": "evaluation_metrics",
+      "category": "metrics",
+      "authority": "taskbook_required",
+      "value": {
+        "forecast_quality": [
+          "spearman_rho_per_node_delta",
+          "auroc_damaged_nodes",
+          "prediction_interval_coverage"
+        ],
+        "allocation_quality": [
+          "overall_score_at_equal_budget",
+          "damaged_node_count",
+          "worst_node_score",
+          "human_budget_for_equal_score"
+        ]
+      },
+      "source": "taskbook/research_task.md#6.2",
+      "status": "locked"
+    },
+    {
+      "id": "excluded_scope",
+      "category": "scope",
+      "authority": "user_locked",
+      "value": [
+        "standalone_literature_summaries",
+        "Super-NaturalInstructions",
+        "LIBERO",
+        "ASAP",
+        "human_live_annotation",
+        "extra_student_model_swap",
+        "Slice_Tuner_bonus_baseline",
+        "QUORUM_bonus_baseline"
+      ],
+      "source": "user_startup_instruction#3",
+      "status": "locked"
+    },
+    {
+      "id": "final_conclusion_seeds",
+      "category": "seeds",
+      "authority": "taskbook_required",
+      "value": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "source": "taskbook/research_task.md#6.2 (>=5 seeds with paired test & effect size)",
+      "status": "locked"
+    },
+    {
+      "id": "inference_engine",
+      "category": "environment",
+      "authority": "user_confirmed",
+      "value": "vLLM 0.30.0 offline batch inference (greedy, temperature=0.0) for full pool labeling & merged-LoRA evaluation",
+      "source": "Experiment Control Packet v1 (confirmed 2026-11-24)",
+      "status": "confirmed"
+    },
+    {
+      "id": "intervention_plan_count",
+      "category": "experiment_scale",
+      "authority": "taskbook_required",
+      "value": ">=300 annotation plans with held-out capability combinations and budget tiers",
+      "source": "taskbook/research_task.md#T5",
+      "status": "locked"
+    },
+    {
+      "id": "intervention_seeds",
+      "category": "seeds",
+      "authority": "user_confirmed",
+      "value": [
+        42,
+        43,
+        44
+      ],
+      "source": "Experiment Control Packet v1 (3 seeds for T5 300 plans)",
+      "status": "confirmed"
+    },
+    {
+      "id": "mandatory_baselines",
+      "category": "baselines",
+      "authority": "taskbook_required",
+      "value": [
+        "all_llm",
+        "all_human",
+        "random_human",
+        "instance_confidence_routing_coannotating",
+        "weakest_node_first",
+        "highest_error_rate_first"
+      ],
+      "source": "taskbook/research_task.md#6.1",
+      "status": "locked"
+    },
+    {
+      "id": "phenomenon_experiment_seeds",
+      "category": "seeds",
+      "authority": "user_confirmed",
+      "value": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "source": "Experiment Control Packet v1 (5 seeds for T4)",
+      "status": "confirmed"
+    },
+    {
+      "id": "preregistered_hypotheses_thresholds",
+      "category": "acceptance",
+      "authority": "taskbook_required",
+      "value": {
+        "H1": "Spearman >= 0.4 AND damaged-node AUROC >= 0.7 on held-out plans, significantly above uniform-error baseline",
+        "H2": "At equal human budget, significantly fewer damaged nodes than strongest baseline with non-inferior overall score; OR <= 70% human budget for equal overall score"
+      },
+      "source": "taskbook/research_task.md#4.2",
+      "status": "locked"
+    },
+    {
+      "id": "primary_datasets",
+      "category": "datasets",
+      "authority": "taskbook_required",
+      "value": [
+        "Spider",
+        "BIRD"
+      ],
+      "source": "taskbook/research_task.md#5.1",
+      "status": "locked"
+    },
+    {
+      "id": "python_environment",
+      "category": "environment",
+      "authority": "user_confirmed",
+      "value": ".venv (training/GNN/eval) + <vllm-env> (vLLM 0.30.0 offline inference)",
+      "source": "Experiment Control Packet v1 (confirmed 2026-11-24)",
+      "status": "confirmed"
+    },
+    {
+      "id": "secondary_dataset",
+      "category": "datasets",
+      "authority": "taskbook_required",
+      "value": [
+        "ScienceQA (text-only, no-image subset)"
+      ],
+      "source": "taskbook/research_task.md#5.1",
+      "status": "locked"
+    },
+    {
+      "id": "split_policy",
+      "category": "split",
+      "authority": "taskbook_required",
+      "value": {
+        "sql_pool": "Spider train + BIRD train (filtered for executable gold SQL)",
+        "sql_val": "50% stratified split of Spider dev + BIRD dev (frozen at M1)",
+        "sql_test": "other 50% stratified split of Spider dev + BIRD dev (frozen at M1, single evaluation only)",
+        "scienceqa": "official train/val/test filtered to no-image subset"
+      },
+      "source": "taskbook/research_task.md#5.1,6.3",
+      "status": "locked"
+    },
+    {
+      "id": "sql_capability_nodes",
+      "category": "capability_graph",
+      "authority": "user_confirmed",
+      "value": [
+        "single_table_filter",
+        "aggregation",
+        "group_by_having",
+        "order_limit",
+        "multi_table_join",
+        "nested_subquery",
+        "set_operations",
+        "string_ops",
+        "date_time_ops",
+        "conditional_expr",
+        "arithmetic_cast",
+        "distinct"
+      ],
+      "source": "Experiment Control Packet v1 (12 nodes; group_by+having merged per taskbook#5.1)",
+      "status": "confirmed"
+    },
+    {
+      "id": "student_model",
+      "category": "models",
+      "authority": "user_confirmed",
+      "value": "Qwen/Qwen2.5-3B-Instruct (+ LoRA r=16, alpha=32, sqlglot-normalized SQL targets)",
+      "source": "Experiment Control Packet v1 (confirmed 2026-11-24)",
+      "status": "confirmed"
+    },
+    {
+      "id": "teacher_model",
+      "category": "models",
+      "authority": "user_confirmed",
+      "value": "Qwen/Qwen2.5-7B-Instruct",
+      "source": "Experiment Control Packet v1 (confirmed 2026-11-24)",
+      "status": "confirmed"
+    }
+  ],
+  "experiment_families": [
+    "phenomenon_controlled_contrast",
+    "intervention_dataset_generation",
+    "consequence_model_comparison",
+    "budget_allocation_comparison",
+    "cross_domain_scienceqa",
+    "ablation_capability_graph_and_m"
+  ],
+  "status": "frozen",
+  "frozen_at": "2026-11-24T09:53:12Z",
+  "sha256": "e7d385bda4d17ffc83bbaae496a30021976ea2c7b9be3e92d7138f258428b431"
+}

@@ -1,0 +1,438 @@
+{
+  "n_train": 199,
+  "n_val": 41,
+  "n_held_out": 60,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "variants": {
+    "baseline_nll": {
+      "config": {
+        "lam_rank": 0.0,
+        "lam_corr": 0.0,
+        "lam_zmse": 0.0,
+        "epochs": 250,
+        "select_by": "nll"
+      },
+      "val": {
+        "spearman_flat": 0.7696,
+        "spearman_flat_std": 0.0021,
+        "spearman_per_plan": 0.7627,
+        "spearman_per_plan_std": 0.003,
+        "damaged_auroc": 0.9522,
+        "damaged_auroc_std": 0.0024,
+        "pi90_coverage": 0.8984,
+        "pi90_coverage_std": 0.0,
+        "mae": 0.0164,
+        "mae_std": 0.0001,
+        "rho_node": 0.3163,
+        "rho_node_std": 0.0233,
+        "cal_scale": 1.0902,
+        "cal_scale_std": 0.0086
+      },
+      "held_out": {
+        "spearman_flat": 0.7715,
+        "spearman_flat_std": 0.0018,
+        "spearman_per_plan": 0.7953,
+        "spearman_per_plan_std": 0.0012,
+        "damaged_auroc": 0.9051,
+        "damaged_auroc_std": 0.0016,
+        "pi90_coverage": 0.9111,
+        "pi90_coverage_std": 0.0032,
+        "mae": 0.0152,
+        "mae_std": 0.0,
+        "rho_node": 0.133,
+        "rho_node_std": 0.0067
+      },
+      "held_out_per_node_rho": {
+        "single_table_filter": 0.4217,
+        "aggregation": -0.0153,
+        "group_by_having": 0.027,
+        "order_limit": 0.0289,
+        "multi_table_join": 0.1323,
+        "nested_subquery": 0.0419,
+        "set_operations": 0.3735,
+        "string_ops": 0.0375,
+        "date_time_ops": 0.1225,
+        "conditional_expr": 0.2324,
+        "arithmetic_cast": -0.089,
+        "distinct": 0.2831
+      }
+    },
+    "nll_plus_rank_1.0": {
+      "config": {
+        "lam_rank": 1.0,
+        "lam_corr": 0.0,
+        "lam_zmse": 0.0,
+        "epochs": 350,
+        "select_by": "total"
+      },
+      "val": {
+        "spearman_flat": 0.6985,
+        "spearman_flat_std": 0.1305,
+        "spearman_per_plan": 0.6923,
+        "spearman_per_plan_std": 0.1216,
+        "damaged_auroc": 0.9469,
+        "damaged_auroc_std": 0.0267,
+        "pi90_coverage": 0.9094,
+        "pi90_coverage_std": 0.022,
+        "mae": 0.02,
+        "mae_std": 0.0072,
+        "rho_node": 0.3071,
+        "rho_node_std": 0.094,
+        "cal_scale": 0.9254,
+        "cal_scale_std": 0.3378
+      },
+      "held_out": {
+        "spearman_flat": 0.7111,
+        "spearman_flat_std": 0.1252,
+        "spearman_per_plan": 0.7238,
+        "spearman_per_plan_std": 0.1386,
+        "damaged_auroc": 0.9004,
+        "damaged_auroc_std": 0.0257,
+        "pi90_coverage": 0.9164,
+        "pi90_coverage_std": 0.0122,
+        "mae": 0.0186,
+        "mae_std": 0.0076,
+        "rho_node": 0.1981,
+        "rho_node_std": 0.0183
+      },
+      "held_out_per_node_rho": {
+        "single_table_filter": 0.4017,
+        "aggregation": -0.0072,
+        "group_by_having": 0.0344,
+        "order_limit": 0.061,
+        "multi_table_join": 0.4025,
+        "nested_subquery": 0.055,
+        "set_operations": 0.3841,
+        "string_ops": 0.115,
+        "date_time_ops": 0.2735,
+        "conditional_expr": 0.2311,
+        "arithmetic_cast": 0.135,
+        "distinct": 0.2912
+      }
+    },
+    "nll_plus_rank_3.0": {
+      "config": {
+        "lam_rank": 3.0,
+        "lam_corr": 0.0,
+        "lam_zmse": 0.0,
+        "epochs": 350,
+        "select_by": "total"
+      },
+      "val": {
+        "spearman_flat": 0.7716,
+        "spearman_flat_std": 0.0061,
+        "spearman_per_plan": 0.7583,
+        "spearman_per_plan_std": 0.0059,
+        "damaged_auroc": 0.9619,
+        "damaged_auroc_std": 0.0012,
+        "pi90_coverage": 0.8984,
+        "pi90_coverage_std": 0.0,
+        "mae": 0.0161,
+        "mae_std": 0.0002,
+        "rho_node": 0.3665,
+        "rho_node_std": 0.0307,
+        "cal_scale": 1.4271,
+        "cal_scale_std": 0.6828
+      },
+      "held_out": {
+        "spearman_flat": 0.775,
+        "spearman_flat_std": 0.0007,
+        "spearman_per_plan": 0.7906,
+        "spearman_per_plan_std": 0.0018,
+        "damaged_auroc": 0.9223,
+        "damaged_auroc_std": 0.0027,
+        "pi90_coverage": 0.9078,
+        "pi90_coverage_std": 0.0047,
+        "mae": 0.0147,
+        "mae_std": 0.0001,
+        "rho_node": 0.2244,
+        "rho_node_std": 0.0283
+      },
+      "held_out_per_node_rho": {
+        "single_table_filter": 0.3778,
+        "aggregation": 0.0015,
+        "group_by_having": 0.0597,
+        "order_limit": 0.124,
+        "multi_table_join": 0.3442,
+        "nested_subquery": 0.0822,
+        "set_operations": 0.386,
+        "string_ops": 0.146,
+        "date_time_ops": 0.4391,
+        "conditional_expr": 0.2998,
+        "arithmetic_cast": 0.1626,
+        "distinct": 0.27
+      }
+    },
+    "nll_plus_corr_1.0": {
+      "config": {
+        "lam_rank": 0.0,
+        "lam_corr": 1.0,
+        "lam_zmse": 0.0,
+        "epochs": 350,
+        "select_by": "total"
+      },
+      "val": {
+        "spearman_flat": 0.7761,
+        "spearman_flat_std": 0.0022,
+        "spearman_per_plan": 0.7606,
+        "spearman_per_plan_std": 0.003,
+        "damaged_auroc": 0.9618,
+        "damaged_auroc_std": 0.0023,
+        "pi90_coverage": 0.8984,
+        "pi90_coverage_std": 0.0,
+        "mae": 0.016,
+        "mae_std": 0.0001,
+        "rho_node": 0.4137,
+        "rho_node_std": 0.024,
+        "cal_scale": 1.087,
+        "cal_scale_std": 0.0221
+      },
+      "held_out": {
+        "spearman_flat": 0.7795,
+        "spearman_flat_std": 0.0023,
+        "spearman_per_plan": 0.7946,
+        "spearman_per_plan_std": 0.002,
+        "damaged_auroc": 0.9202,
+        "damaged_auroc_std": 0.0031,
+        "pi90_coverage": 0.9094,
+        "pi90_coverage_std": 0.0089,
+        "mae": 0.0146,
+        "mae_std": 0.0001,
+        "rho_node": 0.243,
+        "rho_node_std": 0.0102
+      },
+      "held_out_per_node_rho": {
+        "single_table_filter": 0.3984,
+        "aggregation": -0.0358,
+        "group_by_having": 0.0403,
+        "order_limit": 0.2371,
+        "multi_table_join": 0.47,
+        "nested_subquery": 0.0741,
+        "set_operations": 0.3888,
+        "string_ops": 0.2302,
+        "date_time_ops": 0.3704,
+        "conditional_expr": 0.3371,
+        "arithmetic_cast": 0.127,
+        "distinct": 0.2777
+      }
+    },
+    "nll_plus_corr_2.0": {
+      "config": {
+        "lam_rank": 0.0,
+        "lam_corr": 2.0,
+        "lam_zmse": 0.0,
+        "epochs": 350,
+        "select_by": "total"
+      },
+      "val": {
+        "spearman_flat": 0.7836,
+        "spearman_flat_std": 0.0031,
+        "spearman_per_plan": 0.7679,
+        "spearman_per_plan_std": 0.0036,
+        "damaged_auroc": 0.9628,
+        "damaged_auroc_std": 0.0026,
+        "pi90_coverage": 0.8984,
+        "pi90_coverage_std": 0.0,
+        "mae": 0.0157,
+        "mae_std": 0.0001,
+        "rho_node": 0.4542,
+        "rho_node_std": 0.0202,
+        "cal_scale": 1.0884,
+        "cal_scale_std": 0.0143
+      },
+      "held_out": {
+        "spearman_flat": 0.7799,
+        "spearman_flat_std": 0.0016,
+        "spearman_per_plan": 0.7922,
+        "spearman_per_plan_std": 0.001,
+        "damaged_auroc": 0.9232,
+        "damaged_auroc_std": 0.0045,
+        "pi90_coverage": 0.9083,
+        "pi90_coverage_std": 0.0073,
+        "mae": 0.0145,
+        "mae_std": 0.0,
+        "rho_node": 0.2617,
+        "rho_node_std": 0.0125
+      },
+      "held_out_per_node_rho": {
+        "single_table_filter": 0.3982,
+        "aggregation": -0.0142,
+        "group_by_having": 0.0423,
+        "order_limit": 0.2875,
+        "multi_table_join": 0.4987,
+        "nested_subquery": 0.0779,
+        "set_operations": 0.3745,
+        "string_ops": 0.2597,
+        "date_time_ops": 0.423,
+        "conditional_expr": 0.3193,
+        "arithmetic_cast": 0.1654,
+        "distinct": 0.3077
+      }
+    },
+    "nll_plus_zmse_0.5": {
+      "config": {
+        "lam_rank": 0.0,
+        "lam_corr": 0.0,
+        "lam_zmse": 0.5,
+        "epochs": 350,
+        "select_by": "total"
+      },
+      "val": {
+        "spearman_flat": 0.7687,
+        "spearman_flat_std": 0.0025,
+        "spearman_per_plan": 0.7538,
+        "spearman_per_plan_std": 0.0048,
+        "damaged_auroc": 0.9625,
+        "damaged_auroc_std": 0.0019,
+        "pi90_coverage": 0.8984,
+        "pi90_coverage_std": 0.0,
+        "mae": 0.0161,
+        "mae_std": 0.0002,
+        "rho_node": 0.3707,
+        "rho_node_std": 0.0168,
+        "cal_scale": 1.0872,
+        "cal_scale_std": 0.013
+      },
+      "held_out": {
+        "spearman_flat": 0.7785,
+        "spearman_flat_std": 0.001,
+        "spearman_per_plan": 0.7953,
+        "spearman_per_plan_std": 0.0022,
+        "damaged_auroc": 0.9196,
+        "damaged_auroc_std": 0.0027,
+        "pi90_coverage": 0.9094,
+        "pi90_coverage_std": 0.0043,
+        "mae": 0.0147,
+        "mae_std": 0.0001,
+        "rho_node": 0.2238,
+        "rho_node_std": 0.0086
+      },
+      "held_out_per_node_rho": {
+        "single_table_filter": 0.3766,
+        "aggregation": -0.0516,
+        "group_by_having": 0.0517,
+        "order_limit": 0.0831,
+        "multi_table_join": 0.4439,
+        "nested_subquery": 0.0725,
+        "set_operations": 0.3862,
+        "string_ops": 0.2123,
+        "date_time_ops": 0.2911,
+        "conditional_expr": 0.322,
+        "arithmetic_cast": 0.2051,
+        "distinct": 0.2929
+      }
+    },
+    "nll_plus_rank2_corr1": {
+      "config": {
+        "lam_rank": 2.0,
+        "lam_corr": 1.0,
+        "lam_zmse": 0.0,
+        "epochs": 350,
+        "select_by": "total"
+      },
+      "val": {
+        "spearman_flat": 0.7034,
+        "spearman_flat_std": 0.1653,
+        "spearman_per_plan": 0.6837,
+        "spearman_per_plan_std": 0.1694,
+        "damaged_auroc": 0.9435,
+        "damaged_auroc_std": 0.04,
+        "pi90_coverage": 0.9118,
+        "pi90_coverage_std": 0.0268,
+        "mae": 0.02,
+        "mae_std": 0.0088,
+        "rho_node": 0.406,
+        "rho_node_std": 0.0782,
+        "cal_scale": 0.9152,
+        "cal_scale_std": 0.333
+      },
+      "held_out": {
+        "spearman_flat": 0.6803,
+        "spearman_flat_std": 0.1919,
+        "spearman_per_plan": 0.6904,
+        "spearman_per_plan_std": 0.2008,
+        "damaged_auroc": 0.9016,
+        "damaged_auroc_std": 0.0511,
+        "pi90_coverage": 0.9197,
+        "pi90_coverage_std": 0.0369,
+        "mae": 0.0188,
+        "mae_std": 0.0085,
+        "rho_node": 0.2346,
+        "rho_node_std": 0.0573
+      },
+      "held_out_per_node_rho": {
+        "single_table_filter": 0.3969,
+        "aggregation": 0.009,
+        "group_by_having": 0.0109,
+        "order_limit": 0.2132,
+        "multi_table_join": 0.3128,
+        "nested_subquery": 0.0801,
+        "set_operations": 0.3724,
+        "string_ops": 0.1791,
+        "date_time_ops": 0.4632,
+        "conditional_expr": 0.3077,
+        "arithmetic_cast": 0.188,
+        "distinct": 0.2825
+      }
+    },
+    "nll_plus_rank2_zmse0.5": {
+      "config": {
+        "lam_rank": 2.0,
+        "lam_corr": 0.0,
+        "lam_zmse": 0.5,
+        "epochs": 350,
+        "select_by": "total"
+      },
+      "val": {
+        "spearman_flat": 0.7786,
+        "spearman_flat_std": 0.004,
+        "spearman_per_plan": 0.7594,
+        "spearman_per_plan_std": 0.0044,
+        "damaged_auroc": 0.9651,
+        "damaged_auroc_std": 0.0019,
+        "pi90_coverage": 0.8984,
+        "pi90_coverage_std": 0.0,
+        "mae": 0.0158,
+        "mae_std": 0.0001,
+        "rho_node": 0.4044,
+        "rho_node_std": 0.015,
+        "cal_scale": 1.0844,
+        "cal_scale_std": 0.0112
+      },
+      "held_out": {
+        "spearman_flat": 0.7771,
+        "spearman_flat_std": 0.001,
+        "spearman_per_plan": 0.7917,
+        "spearman_per_plan_std": 0.0012,
+        "damaged_auroc": 0.9255,
+        "damaged_auroc_std": 0.002,
+        "pi90_coverage": 0.9031,
+        "pi90_coverage_std": 0.0037,
+        "mae": 0.0146,
+        "mae_std": 0.0,
+        "rho_node": 0.2444,
+        "rho_node_std": 0.0084
+      },
+      "held_out_per_node_rho": {
+        "single_table_filter": 0.3619,
+        "aggregation": -0.0382,
+        "group_by_having": 0.0524,
+        "order_limit": 0.1523,
+        "multi_table_join": 0.4356,
+        "nested_subquery": 0.0802,
+        "set_operations": 0.3681,
+        "string_ops": 0.2195,
+        "date_time_ops": 0.446,
+        "conditional_expr": 0.3418,
+        "arithmetic_cast": 0.2441,
+        "distinct": 0.2694
+      }
+    }
+  }
+}

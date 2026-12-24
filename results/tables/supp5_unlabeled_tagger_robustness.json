@@ -1,0 +1,108 @@
+{
+  "n_pool_queries": 17168,
+  "n_held_out_plans": 60,
+  "tagger_accuracy": {
+    "teacher_sql_sqlglot": {
+      "micro_f1": 0.819,
+      "macro_f1": 0.6722,
+      "mean_jaccard": 0.7546,
+      "per_node_f1": {
+        "single_table_filter": 0.9482,
+        "aggregation": 0.9089,
+        "group_by_having": 0.8306,
+        "order_limit": 0.8403,
+        "multi_table_join": 0.8405,
+        "nested_subquery": 0.335,
+        "set_operations": 0.2695,
+        "string_ops": 0.5533,
+        "date_time_ops": 0.6066,
+        "conditional_expr": 0.6991,
+        "arithmetic_cast": 0.8234,
+        "distinct": 0.4104
+      }
+    },
+    "nl_only_tfidf_lr": {
+      "micro_f1": 0.8563,
+      "macro_f1": 0.7702,
+      "mean_jaccard": 0.7808,
+      "per_node_f1": {
+        "single_table_filter": 0.9334,
+        "aggregation": 0.9242,
+        "group_by_having": 0.8041,
+        "order_limit": 0.8989,
+        "multi_table_join": 0.8504,
+        "nested_subquery": 0.5952,
+        "set_operations": 0.678,
+        "string_ops": 0.6761,
+        "date_time_ops": 0.6592,
+        "conditional_expr": 0.7063,
+        "arithmetic_cast": 0.8555,
+        "distinct": 0.6608
+      }
+    }
+  },
+  "forecast_e2e": {
+    "oracle_gold_sqlglot": {
+      "spearman_flat": 0.7715,
+      "spearman_per_plan": 0.7953,
+      "damaged_auroc": 0.9051,
+      "pi90_coverage": 0.9111,
+      "mae": 0.0152,
+      "spearman_flat_std": 0.0018,
+      "spearman_per_plan_std": 0.0012,
+      "damaged_auroc_std": 0.0016,
+      "pi90_coverage_std": 0.0032,
+      "mae_std": 0.0
+    },
+    "teacher_sql_sqlglot": {
+      "spearman_flat": 0.7703,
+      "spearman_per_plan": 0.7951,
+      "damaged_auroc": 0.9065,
+      "pi90_coverage": 0.9067,
+      "mae": 0.0152,
+      "spearman_flat_std": 0.0009,
+      "spearman_per_plan_std": 0.001,
+      "damaged_auroc_std": 0.0016,
+      "pi90_coverage_std": 0.0074,
+      "mae_std": 0.0001
+    },
+    "nl_only_tfidf_lr": {
+      "spearman_flat": 0.7707,
+      "spearman_per_plan": 0.7948,
+      "damaged_auroc": 0.9075,
+      "pi90_coverage": 0.9092,
+      "mae": 0.0153,
+      "spearman_flat_std": 0.0024,
+      "spearman_per_plan_std": 0.0016,
+      "damaged_auroc_std": 0.0012,
+      "pi90_coverage_std": 0.0027,
+      "mae_std": 0.0001
+    }
+  },
+  "forecast_gold_trained_tested_on_pred": {
+    "teacher_sql_sqlglot": {
+      "spearman_flat": 0.7687,
+      "spearman_per_plan": 0.7936,
+      "damaged_auroc": 0.9077,
+      "pi90_coverage": 0.9058,
+      "mae": 0.0152,
+      "spearman_flat_std": 0.0017,
+      "spearman_per_plan_std": 0.0022,
+      "damaged_auroc_std": 0.0016,
+      "pi90_coverage_std": 0.0031,
+      "mae_std": 0.0
+    },
+    "nl_only_tfidf_lr": {
+      "spearman_flat": 0.7714,
+      "spearman_per_plan": 0.7941,
+      "damaged_auroc": 0.9065,
+      "pi90_coverage": 0.9094,
+      "mae": 0.0152,
+      "spearman_flat_std": 0.0028,
+      "spearman_per_plan_std": 0.0033,
+      "damaged_auroc_std": 0.0026,
+      "pi90_coverage_std": 0.0016,
+      "mae_std": 0.0
+    }
+  }
+}

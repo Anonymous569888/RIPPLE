@@ -1,0 +1,163 @@
+{
+  "m_per_node": 50,
+  "seed": 1000,
+  "unique_human_audit_items": 592,
+  "profile": {
+    "single_table_filter": {
+      "sampled_m": 50,
+      "error_rate": 0.48,
+      "error_type_rates": {
+        "syntax_error": 0.02,
+        "schema_error": 0.18,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.0,
+        "wrong_result": 0.28
+      }
+    },
+    "aggregation": {
+      "sampled_m": 50,
+      "error_rate": 0.34,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.08,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.02,
+        "empty_result": 0.04,
+        "wrong_result": 0.2
+      }
+    },
+    "group_by_having": {
+      "sampled_m": 50,
+      "error_rate": 0.56,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.1,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.02,
+        "empty_result": 0.04,
+        "wrong_result": 0.38
+      }
+    },
+    "order_limit": {
+      "sampled_m": 50,
+      "error_rate": 0.42,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.18,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.08,
+        "wrong_result": 0.16
+      }
+    },
+    "multi_table_join": {
+      "sampled_m": 50,
+      "error_rate": 0.42,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.12,
+        "function_error": 0.0,
+        "runtime_error": 0.02,
+        "timeout": 0.02,
+        "empty_result": 0.04,
+        "wrong_result": 0.2
+      }
+    },
+    "nested_subquery": {
+      "sampled_m": 50,
+      "error_rate": 0.42,
+      "error_type_rates": {
+        "syntax_error": 0.02,
+        "schema_error": 0.1,
+        "function_error": 0.0,
+        "runtime_error": 0.02,
+        "timeout": 0.0,
+        "empty_result": 0.06,
+        "wrong_result": 0.22
+      }
+    },
+    "set_operations": {
+      "sampled_m": 50,
+      "error_rate": 0.56,
+      "error_type_rates": {
+        "syntax_error": 0.02,
+        "schema_error": 0.04,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.22,
+        "wrong_result": 0.26
+      }
+    },
+    "string_ops": {
+      "sampled_m": 50,
+      "error_rate": 0.48,
+      "error_type_rates": {
+        "syntax_error": 0.02,
+        "schema_error": 0.14,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.08,
+        "wrong_result": 0.2
+      }
+    },
+    "date_time_ops": {
+      "sampled_m": 50,
+      "error_rate": 0.56,
+      "error_type_rates": {
+        "syntax_error": 0.06,
+        "schema_error": 0.14,
+        "function_error": 0.1,
+        "runtime_error": 0.02,
+        "timeout": 0.0,
+        "empty_result": 0.0,
+        "wrong_result": 0.22
+      }
+    },
+    "conditional_expr": {
+      "sampled_m": 50,
+      "error_rate": 0.7,
+      "error_type_rates": {
+        "syntax_error": 0.04,
+        "schema_error": 0.28,
+        "function_error": 0.06,
+        "runtime_error": 0.04,
+        "timeout": 0.0,
+        "empty_result": 0.0,
+        "wrong_result": 0.28
+      }
+    },
+    "arithmetic_cast": {
+      "sampled_m": 50,
+      "error_rate": 0.66,
+      "error_type_rates": {
+        "syntax_error": 0.06,
+        "schema_error": 0.1,
+        "function_error": 0.06,
+        "runtime_error": 0.02,
+        "timeout": 0.0,
+        "empty_result": 0.04,
+        "wrong_result": 0.38
+      }
+    },
+    "distinct": {
+      "sampled_m": 50,
+      "error_rate": 0.38,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.08,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.02,
+        "wrong_result": 0.24
+      }
+    }
+  }
+}

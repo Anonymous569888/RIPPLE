@@ -1,0 +1,41 @@
+{
+  "n_held_out_plans": 60,
+  "m_ablation_model_c_v2": {
+    "m=10": {
+      "spearman_flat": 0.7715,
+      "spearman_flat_std": 0.0023,
+      "damaged_auroc": 0.906,
+      "damaged_auroc_std": 0.0031,
+      "pi90_coverage": 0.9103,
+      "mae": 0.015
+    },
+    "m=25": {
+      "spearman_flat": 0.7715,
+      "spearman_flat_std": 0.0018,
+      "damaged_auroc": 0.9051,
+      "damaged_auroc_std": 0.0016,
+      "pi90_coverage": 0.9111,
+      "mae": 0.0152
+    },
+    "m=50": {
+      "spearman_flat": 0.772,
+      "spearman_flat_std": 0.0009,
+      "damaged_auroc": 0.9063,
+      "damaged_auroc_std": 0.0005,
+      "pi90_coverage": 0.9117,
+      "mae": 0.0152
+    }
+  },
+  "fair_uniform_error_baseline": {
+    "spearman_flat": 0.3402,
+    "spearman_per_plan": 0.366,
+    "damaged_auroc": 0.6318,
+    "pi90_coverage": 0.9111,
+    "mae": 0.0232
+  },
+  "within_node_spearman": {
+    "fair_uniform_error": -0.0794,
+    "model_a_linear": 0.1281,
+    "model_c_gnn_v2": 0.133
+  }
+}

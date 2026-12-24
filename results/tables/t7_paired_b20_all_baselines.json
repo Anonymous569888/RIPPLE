@@ -1,0 +1,42 @@
+{
+  "random_b20": {
+    "delta_ex_pp": 0.23,
+    "p_ex": 0.4159,
+    "d_ex": 0.41,
+    "delta_dmg": -1.4,
+    "p_dmg": 0.0516,
+    "d_dmg": -1.23,
+    "delta_min_pp": 4.92,
+    "p_min": 0.0828
+  },
+  "coannotating_conf_b20": {
+    "delta_ex_pp": 0.52,
+    "p_ex": 0.3182,
+    "d_ex": 0.51,
+    "delta_dmg": -0.4,
+    "p_dmg": 0.1778,
+    "d_dmg": -0.73,
+    "delta_min_pp": 2.95,
+    "p_min": 0.0877
+  },
+  "highest_error_rate_b20": {
+    "delta_ex_pp": 1.19,
+    "p_ex": 0.0526,
+    "d_ex": 1.22,
+    "delta_dmg": -0.2,
+    "p_dmg": 0.3739,
+    "d_dmg": -0.45,
+    "delta_min_pp": 1.97,
+    "p_min": 0.2354
+  },
+  "weakest_node_first_b20": {
+    "delta_ex_pp": 0.8,
+    "p_ex": 0.2225,
+    "d_ex": 0.65,
+    "delta_dmg": -0.2,
+    "p_dmg": 0.6213,
+    "d_dmg": -0.24,
+    "delta_min_pp": -0.65,
+    "p_min": 0.7576
+  }
+}

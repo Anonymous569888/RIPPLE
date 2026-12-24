@@ -1,0 +1,97 @@
+{
+  "engine": "vllm_0.30.0",
+  "model_path": "Qwen/Qwen2.5-7B-Instruct",
+  "lora_path": null,
+  "split_file": "data/processed/sql_pool.jsonl",
+  "num_examples": 17168,
+  "overall_ex": 0.5794,
+  "overall_correct": 9947,
+  "by_dataset": {
+    "bird": {
+      "correct": 3564,
+      "total": 8537,
+      "ex": 0.4175
+    },
+    "spider": {
+      "correct": 6383,
+      "total": 8631,
+      "ex": 0.7395
+    }
+  },
+  "per_node_mastery": {
+    "single_table_filter": {
+      "correct": 6958,
+      "total": 12557,
+      "accuracy": 0.5541
+    },
+    "aggregation": {
+      "correct": 4547,
+      "total": 7972,
+      "accuracy": 0.5704
+    },
+    "group_by_having": {
+      "correct": 1467,
+      "total": 2854,
+      "accuracy": 0.514
+    },
+    "order_limit": {
+      "correct": 1849,
+      "total": 3439,
+      "accuracy": 0.5377
+    },
+    "multi_table_join": {
+      "correct": 5072,
+      "total": 10280,
+      "accuracy": 0.4934
+    },
+    "nested_subquery": {
+      "correct": 844,
+      "total": 1470,
+      "accuracy": 0.5741
+    },
+    "set_operations": {
+      "correct": 283,
+      "total": 541,
+      "accuracy": 0.5231
+    },
+    "string_ops": {
+      "correct": 382,
+      "total": 916,
+      "accuracy": 0.417
+    },
+    "date_time_ops": {
+      "correct": 88,
+      "total": 308,
+      "accuracy": 0.2857
+    },
+    "conditional_expr": {
+      "correct": 276,
+      "total": 860,
+      "accuracy": 0.3209
+    },
+    "arithmetic_cast": {
+      "correct": 324,
+      "total": 1329,
+      "accuracy": 0.2438
+    },
+    "distinct": {
+      "correct": 1369,
+      "total": 2424,
+      "accuracy": 0.5648
+    }
+  },
+  "error_categories": {
+    "correct": 9947,
+    "wrong_result": 3668,
+    "schema_error": 2046,
+    "empty_result": 836,
+    "syntax_error": 232,
+    "gold_exec_failed": 214,
+    "timeout": 92,
+    "function_error": 80,
+    "runtime_error": 53
+  },
+  "elapsed_sec": 1384.5,
+  "generation_sec": 331.0,
+  "git_commit": "ca43a63674499070dff21d2e0a2959b0698b9de8"
+}

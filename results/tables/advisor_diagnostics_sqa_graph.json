@@ -1,0 +1,33 @@
+{
+  "plan_invariant": {
+    "spearman_flat": 0.4519,
+    "spearman_per_plan": 0.4312,
+    "damaged_auroc": 0.6961,
+    "pi90_coverage": 0.9375,
+    "mae": 0.0295
+  },
+  "full_gsyn": {
+    "spearman_flat": 0.8183,
+    "spearman_per_plan": 0.8338,
+    "damaged_auroc": 0.9193,
+    "pi90_coverage": 0.8903,
+    "mae": 0.0169,
+    "spearman_flat_sd": 0.0065
+  },
+  "no_edge_mlp": {
+    "spearman_flat": 0.8139,
+    "spearman_per_plan": 0.8275,
+    "damaged_auroc": 0.9194,
+    "pi90_coverage": 0.9056,
+    "mae": 0.0175,
+    "spearman_flat_sd": 0.0029
+  },
+  "random_same_density": {
+    "spearman_flat": 0.809,
+    "spearman_per_plan": 0.8163,
+    "damaged_auroc": 0.9137,
+    "pi90_coverage": 0.8986,
+    "mae": 0.0174,
+    "spearman_flat_sd": 0.0073
+  }
+}

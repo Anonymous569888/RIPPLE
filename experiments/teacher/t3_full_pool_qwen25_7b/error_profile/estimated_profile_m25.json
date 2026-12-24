@@ -1,0 +1,163 @@
+{
+  "m_per_node": 25,
+  "seed": 1000,
+  "unique_human_audit_items": 299,
+  "profile": {
+    "single_table_filter": {
+      "sampled_m": 25,
+      "error_rate": 0.48,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.2,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.0,
+        "wrong_result": 0.28
+      }
+    },
+    "aggregation": {
+      "sampled_m": 25,
+      "error_rate": 0.36,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.12,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.04,
+        "wrong_result": 0.2
+      }
+    },
+    "group_by_having": {
+      "sampled_m": 25,
+      "error_rate": 0.4,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.12,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.04,
+        "wrong_result": 0.24
+      }
+    },
+    "order_limit": {
+      "sampled_m": 25,
+      "error_rate": 0.4,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.2,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.0,
+        "wrong_result": 0.2
+      }
+    },
+    "multi_table_join": {
+      "sampled_m": 25,
+      "error_rate": 0.52,
+      "error_type_rates": {
+        "syntax_error": 0.04,
+        "schema_error": 0.08,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.04,
+        "wrong_result": 0.32
+      }
+    },
+    "nested_subquery": {
+      "sampled_m": 25,
+      "error_rate": 0.36,
+      "error_type_rates": {
+        "syntax_error": 0.04,
+        "schema_error": 0.12,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.04,
+        "wrong_result": 0.16
+      }
+    },
+    "set_operations": {
+      "sampled_m": 25,
+      "error_rate": 0.48,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.08,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.16,
+        "wrong_result": 0.24
+      }
+    },
+    "string_ops": {
+      "sampled_m": 25,
+      "error_rate": 0.52,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.08,
+        "function_error": 0.04,
+        "runtime_error": 0.04,
+        "timeout": 0.0,
+        "empty_result": 0.12,
+        "wrong_result": 0.24
+      }
+    },
+    "date_time_ops": {
+      "sampled_m": 25,
+      "error_rate": 0.72,
+      "error_type_rates": {
+        "syntax_error": 0.04,
+        "schema_error": 0.24,
+        "function_error": 0.04,
+        "runtime_error": 0.04,
+        "timeout": 0.04,
+        "empty_result": 0.08,
+        "wrong_result": 0.24
+      }
+    },
+    "conditional_expr": {
+      "sampled_m": 25,
+      "error_rate": 0.6,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.16,
+        "function_error": 0.0,
+        "runtime_error": 0.08,
+        "timeout": 0.0,
+        "empty_result": 0.0,
+        "wrong_result": 0.36
+      }
+    },
+    "arithmetic_cast": {
+      "sampled_m": 25,
+      "error_rate": 0.68,
+      "error_type_rates": {
+        "syntax_error": 0.04,
+        "schema_error": 0.28,
+        "function_error": 0.04,
+        "runtime_error": 0.04,
+        "timeout": 0.0,
+        "empty_result": 0.0,
+        "wrong_result": 0.28
+      }
+    },
+    "distinct": {
+      "sampled_m": 25,
+      "error_rate": 0.36,
+      "error_type_rates": {
+        "syntax_error": 0.0,
+        "schema_error": 0.12,
+        "function_error": 0.0,
+        "runtime_error": 0.0,
+        "timeout": 0.0,
+        "empty_result": 0.04,
+        "wrong_result": 0.2
+      }
+    }
+  }
+}

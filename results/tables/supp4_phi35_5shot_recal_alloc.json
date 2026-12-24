@@ -1,0 +1,241 @@
+{
+  "forecast_5shot_recalibration": {
+    "alpha_qwen": 1.0792,
+    "mode_a_alpha_only": {
+      "alpha_mean": 2.5481,
+      "alpha_std": 0.1437,
+      "test15_metrics": {
+        "spearman_flat": 0.4484,
+        "spearman_flat_std": 0.0135,
+        "spearman_per_plan": 0.4422,
+        "spearman_per_plan_std": 0.0133,
+        "damaged_auroc": 0.9329,
+        "damaged_auroc_std": 0.0113,
+        "pi90_coverage": 0.893,
+        "pi90_coverage_std": 0.036,
+        "mae": 0.0363,
+        "mae_std": 0.0006
+      }
+    },
+    "mode_b_bias_plus_alpha": {
+      "alpha_mean": 1.0901,
+      "alpha_std": 0.2385,
+      "mean_abs_bias_pp": 3.111,
+      "test15_metrics": {
+        "spearman_flat": 0.8223,
+        "spearman_flat_std": 0.0294,
+        "spearman_per_plan": 0.8384,
+        "spearman_per_plan_std": 0.0307,
+        "damaged_auroc": 0.9644,
+        "damaged_auroc_std": 0.0162,
+        "pi90_coverage": 0.8146,
+        "pi90_coverage_std": 0.0923,
+        "mae": 0.0187,
+        "mae_std": 0.0012
+      }
+    }
+  },
+  "fixed_5shot_cal_plan_indices": [
+    0,
+    1,
+    2,
+    10,
+    11
+  ],
+  "alpha_a_fixed": 2.7422,
+  "alpha_b_fixed": 1.3886,
+  "plan_comparison": {
+    "zeroshot_order": [
+      "date_time_ops",
+      "set_operations",
+      "distinct"
+    ],
+    "alpha_only_order": [
+      "date_time_ops",
+      "distinct"
+    ],
+    "alpha_only_jaccard_vs_zs": 0.6719,
+    "bias_alpha_order": [
+      "date_time_ops",
+      "distinct"
+    ],
+    "bias_alpha_jaccard_vs_zs": 0.6719
+  },
+  "alloc_b20_sql_val": {
+    "all_llm": {
+      "overall_ex_mean": 0.417,
+      "overall_ex_std": 0.0061,
+      "macro_ex_mean": 0.2857,
+      "macro_ex_std": 0.0052,
+      "damaged_gt0_mean": 3.0,
+      "damaged_gt1pp_mean": 2.67,
+      "worst_drop_mean": -0.0315,
+      "per_seed": [
+        {
+          "seed": 42,
+          "overall_ex": 0.4084,
+          "macro_ex": 0.2784000039100647,
+          "damaged_gt0": 4,
+          "damaged_gt1pp": 3,
+          "worst_drop": -0.04209999740123749
+        },
+        {
+          "seed": 43,
+          "overall_ex": 0.4217,
+          "macro_ex": 0.2881750166416168,
+          "damaged_gt0": 2,
+          "damaged_gt1pp": 2,
+          "worst_drop": -0.02219998836517334
+        },
+        {
+          "seed": 44,
+          "overall_ex": 0.4209,
+          "macro_ex": 0.2904833257198334,
+          "damaged_gt0": 3,
+          "damaged_gt1pp": 3,
+          "worst_drop": -0.030099987983703613
+        }
+      ]
+    },
+    "coannotating_conf": {
+      "overall_ex_mean": 0.4105,
+      "overall_ex_std": 0.0054,
+      "macro_ex_mean": 0.2815,
+      "macro_ex_std": 0.0016,
+      "damaged_gt0_mean": 4.33,
+      "damaged_gt1pp_mean": 4.0,
+      "worst_drop_mean": -0.0463,
+      "per_seed": [
+        {
+          "seed": 42,
+          "overall_ex": 0.403,
+          "macro_ex": 0.2818583548069,
+          "damaged_gt0": 5,
+          "damaged_gt1pp": 4,
+          "worst_drop": -0.05419999361038208
+        },
+        {
+          "seed": 43,
+          "overall_ex": 0.4131,
+          "macro_ex": 0.28325000405311584,
+          "damaged_gt0": 4,
+          "damaged_gt1pp": 4,
+          "worst_drop": -0.04869997501373291
+        },
+        {
+          "seed": 44,
+          "overall_ex": 0.4154,
+          "macro_ex": 0.279491662979126,
+          "damaged_gt0": 4,
+          "damaged_gt1pp": 4,
+          "worst_drop": -0.03610000014305115
+        }
+      ]
+    },
+    "highest_error_rate": {
+      "overall_ex_mean": 0.4043,
+      "overall_ex_std": 0.0085,
+      "macro_ex_mean": 0.2733,
+      "macro_ex_std": 0.0035,
+      "damaged_gt0_mean": 4.67,
+      "damaged_gt1pp_mean": 4.33,
+      "worst_drop_mean": -0.0463,
+      "per_seed": [
+        {
+          "seed": 42,
+          "overall_ex": 0.3928,
+          "macro_ex": 0.26849165558815,
+          "damaged_gt0": 6,
+          "damaged_gt1pp": 5,
+          "worst_drop": -0.04189997911453247
+        },
+        {
+          "seed": 43,
+          "overall_ex": 0.4131,
+          "macro_ex": 0.27441665530204773,
+          "damaged_gt0": 4,
+          "damaged_gt1pp": 4,
+          "worst_drop": -0.04869997501373291
+        },
+        {
+          "seed": 44,
+          "overall_ex": 0.4069,
+          "macro_ex": 0.2769416868686676,
+          "damaged_gt0": 4,
+          "damaged_gt1pp": 4,
+          "worst_drop": -0.04839999973773956
+        }
+      ]
+    },
+    "ripple_greedy_zeroshot": {
+      "overall_ex_mean": 0.4038,
+      "overall_ex_std": 0.0113,
+      "macro_ex_mean": 0.2767,
+      "macro_ex_std": 0.0095,
+      "damaged_gt0_mean": 3.67,
+      "damaged_gt1pp_mean": 3.67,
+      "worst_drop_mean": -0.0485,
+      "per_seed": [
+        {
+          "seed": 42,
+          "overall_ex": 0.3882,
+          "macro_ex": 0.2635999619960785,
+          "damaged_gt0": 5,
+          "damaged_gt1pp": 5,
+          "worst_drop": -0.06449999660253525
+        },
+        {
+          "seed": 43,
+          "overall_ex": 0.4147,
+          "macro_ex": 0.2859416604042053,
+          "damaged_gt0": 3,
+          "damaged_gt1pp": 3,
+          "worst_drop": -0.0339999794960022
+        },
+        {
+          "seed": 44,
+          "overall_ex": 0.4084,
+          "macro_ex": 0.28058335185050964,
+          "damaged_gt0": 3,
+          "damaged_gt1pp": 3,
+          "worst_drop": -0.04709997773170471
+        }
+      ]
+    },
+    "ripple_greedy_5shot_alpha": {
+      "overall_ex_mean": 0.4011,
+      "overall_ex_std": 0.0074,
+      "macro_ex_mean": 0.276,
+      "macro_ex_std": 0.0073,
+      "damaged_gt0_mean": 4.33,
+      "damaged_gt1pp_mean": 3.67,
+      "worst_drop_mean": -0.0424,
+      "per_seed": [
+        {
+          "seed": 42,
+          "overall_ex": 0.3928,
+          "macro_ex": 0.2678166627883911,
+          "damaged_gt0": 5,
+          "damaged_gt1pp": 4,
+          "worst_drop": -0.04580000042915344
+        },
+        {
+          "seed": 43,
+          "overall_ex": 0.4108,
+          "macro_ex": 0.28560832142829895,
+          "damaged_gt0": 4,
+          "damaged_gt1pp": 3,
+          "worst_drop": -0.03270000219345093
+        },
+        {
+          "seed": 44,
+          "overall_ex": 0.3998,
+          "macro_ex": 0.2745499908924103,
+          "damaged_gt0": 4,
+          "damaged_gt1pp": 4,
+          "worst_drop": -0.04869997501373291
+        }
+      ]
+    }
+  }
+}

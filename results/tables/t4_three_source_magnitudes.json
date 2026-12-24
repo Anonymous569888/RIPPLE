@@ -1,0 +1,20 @@
+{
+  "init_overall_node_mean": 0.2744,
+  "all_gold_overall_node_mean": 0.3398,
+  "clean_single_node_forgetting_neg_transfer": {
+    "num_negative_off_diag_pairs": 68,
+    "mean_drop_when_negative": -0.0414,
+    "worst_drop": -0.1382,
+    "overall_off_diag_mean": -0.0046
+  },
+  "wrong_label_controlled_contrast": {
+    "mean_self_delta": -0.0233,
+    "worst_self_drop": -0.0759,
+    "num_self_drops": 10,
+    "mean_off_diag_delta": -0.0038,
+    "num_negative_off_diag_pairs": 81,
+    "mean_off_diag_drop_when_negative": -0.0172,
+    "worst_off_diag_drop": -0.0517,
+    "num_stat_sig_drops_p05": 33
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "m_ablation_model_c_v2": {
+    "m=10": {
+      "spearman_flat": 0.7837,
+      "damaged_auroc": 0.9125
+    },
+    "m=25": {
+      "spearman_flat": 0.7841,
+      "damaged_auroc": 0.9118
+    },
+    "m=50": {
+      "spearman_flat": 0.7841,
+      "damaged_auroc": 0.9126
+    }
+  },
+  "fair_uniform_error_baseline": {
+    "spearman_flat": 0.341,
+    "spearman_per_plan": 0.3665,
+    "damaged_auroc": 0.6389,
+    "pi90_coverage": 0.9095,
+    "mae": 0.0229
+  },
+  "within_node_spearman": {
+    "fair_uniform_error": -0.0775,
+    "model_a_linear": 0.1366,
+    "model_c_gnn_v2": 0.1337
+  }
+}

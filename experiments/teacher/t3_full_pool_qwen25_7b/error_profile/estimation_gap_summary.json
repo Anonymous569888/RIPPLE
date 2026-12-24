@@ -1,0 +1,23 @@
+{
+  "m=10": {
+    "mean_unique_audit_items": 119.3,
+    "mae_mean": 0.1287,
+    "mae_std": 0.0361,
+    "rmse_mean": 0.1573,
+    "spearman_mean": 0.5564
+  },
+  "m=25": {
+    "mean_unique_audit_items": 297.2,
+    "mae_mean": 0.0743,
+    "mae_std": 0.0173,
+    "rmse_mean": 0.0927,
+    "spearman_mean": 0.7036
+  },
+  "m=50": {
+    "mean_unique_audit_items": 588.5,
+    "mae_mean": 0.0534,
+    "mae_std": 0.013,
+    "rmse_mean": 0.0654,
+    "spearman_mean": 0.7786
+  }
+}
