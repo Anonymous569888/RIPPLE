@@ -255,7 +255,7 @@ def main() -> None:
 
     plt.tight_layout()
     for out_pdf in (
-        ROOT / "paper/acl2027/figures/fig3_exp3_t6_consequence_models.pdf",
+        ROOT / "results/figures/pub/fig3_exp3_t6_consequence_models.pdf",
         ROOT / "results/figures/pub/fig3_exp3_t6_consequence_models.pdf",
     ):
         fig.savefig(out_pdf, bbox_inches="tight", dpi=300)

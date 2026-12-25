@@ -1,0 +1,482 @@
+[
+  {
+    "run_id": "t4_all_gold_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_all_gold.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_all_gold_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_all_gold_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_all_gold_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_all_gold_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_all_gold.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_all_gold_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_all_gold_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_all_gold_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_all_gold_s46",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_all_gold.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_all_gold_s46",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_all_gold_s46/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_all_gold_s46",
+    "seed": 46,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_single_table_filter_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_single_table_filter.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_single_table_filter_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_single_table_filter_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_single_table_filter_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_single_table_filter_s45",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_single_table_filter.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_single_table_filter_s45",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_single_table_filter_s45/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_single_table_filter_s45",
+    "seed": 45,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_aggregation_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_aggregation.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_aggregation_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_aggregation_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_aggregation_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_aggregation_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_aggregation.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_aggregation_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_aggregation_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_aggregation_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_aggregation_s46",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_aggregation.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_aggregation_s46",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_aggregation_s46/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_aggregation_s46",
+    "seed": 46,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_group_by_having_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_group_by_having.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_group_by_having_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_group_by_having_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_group_by_having_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_group_by_having_s45",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_group_by_having.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_group_by_having_s45",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_group_by_having_s45/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_group_by_having_s45",
+    "seed": 45,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_order_limit_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_order_limit.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_order_limit_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_order_limit_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_order_limit_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_order_limit_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_order_limit.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_order_limit_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_order_limit_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_order_limit_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_order_limit_s46",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_order_limit.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_order_limit_s46",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_order_limit_s46/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_order_limit_s46",
+    "seed": 46,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_multi_table_join_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_multi_table_join.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_multi_table_join_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_multi_table_join_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_multi_table_join_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_multi_table_join_s45",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_multi_table_join.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_multi_table_join_s45",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_multi_table_join_s45/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_multi_table_join_s45",
+    "seed": 45,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_nested_subquery_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_nested_subquery.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_nested_subquery_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_nested_subquery_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_nested_subquery_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_nested_subquery_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_nested_subquery.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_nested_subquery_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_nested_subquery_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_nested_subquery_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_nested_subquery_s46",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_nested_subquery.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_nested_subquery_s46",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_nested_subquery_s46/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_nested_subquery_s46",
+    "seed": 46,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_set_operations_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_set_operations.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_set_operations_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_set_operations_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_set_operations_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_set_operations_s45",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_set_operations.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_set_operations_s45",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_set_operations_s45/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_set_operations_s45",
+    "seed": 45,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_string_ops_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_string_ops.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_string_ops_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_string_ops_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_string_ops_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_string_ops_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_string_ops.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_string_ops_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_string_ops_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_string_ops_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_string_ops_s46",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_string_ops.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_string_ops_s46",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_string_ops_s46/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_string_ops_s46",
+    "seed": 46,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_date_time_ops_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_date_time_ops.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_date_time_ops_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_date_time_ops_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_date_time_ops_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_date_time_ops_s45",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_date_time_ops.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_date_time_ops_s45",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_date_time_ops_s45/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_date_time_ops_s45",
+    "seed": 45,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_conditional_expr_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_conditional_expr.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_conditional_expr_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_conditional_expr_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_conditional_expr_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_conditional_expr_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_conditional_expr.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_conditional_expr_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_conditional_expr_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_conditional_expr_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_arithmetic_cast_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_arithmetic_cast.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_arithmetic_cast_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_arithmetic_cast_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_arithmetic_cast_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_arithmetic_cast_s45",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_arithmetic_cast.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_arithmetic_cast_s45",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_arithmetic_cast_s45/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_arithmetic_cast_s45",
+    "seed": 45,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_distinct_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_distinct.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_distinct_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_distinct_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_distinct_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_distinct_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_distinct.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_distinct_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_distinct_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_distinct_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_replace_distinct_s46",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_replace_distinct.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_replace_distinct_s46",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_replace_distinct_s46/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_replace_distinct_s46",
+    "seed": 46,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_single_table_filter_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_single_table_filter.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_single_table_filter_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_single_table_filter_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_single_table_filter_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_group_by_having_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_group_by_having.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_group_by_having_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_group_by_having_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_group_by_having_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_order_limit_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_order_limit.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_order_limit_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_order_limit_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_order_limit_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_order_limit_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_order_limit.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_order_limit_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_order_limit_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_order_limit_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_multi_table_join_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_multi_table_join.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_multi_table_join_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_multi_table_join_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_multi_table_join_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_nested_subquery_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_nested_subquery.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_nested_subquery_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_nested_subquery_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_nested_subquery_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_nested_subquery_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_nested_subquery.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_nested_subquery_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_nested_subquery_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_nested_subquery_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_set_operations_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_set_operations.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_set_operations_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_set_operations_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_set_operations_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_string_ops_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_string_ops.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_string_ops_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_string_ops_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_string_ops_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_string_ops_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_string_ops.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_string_ops_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_string_ops_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_string_ops_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_date_time_ops_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_date_time_ops.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_date_time_ops_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_date_time_ops_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_date_time_ops_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_conditional_expr_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_conditional_expr.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_conditional_expr_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_conditional_expr_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_conditional_expr_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_conditional_expr_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_conditional_expr.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_conditional_expr_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_conditional_expr_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_conditional_expr_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_arithmetic_cast_s43",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_arithmetic_cast.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_arithmetic_cast_s43",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_arithmetic_cast_s43/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_arithmetic_cast_s43",
+    "seed": 43,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_distinct_s42",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_distinct.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_distinct_s42",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_distinct_s42/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_distinct_s42",
+    "seed": 42,
+    "epochs": 2,
+    "lr": 0.0001
+  },
+  {
+    "run_id": "t4_single_gold_distinct_s44",
+    "train_file": "experiments/t4_phenomenon/manifests/plan_single_gold_distinct.jsonl",
+    "train_dir": "experiments/t4_phenomenon/adapters/t4_single_gold_distinct_s44",
+    "lora_path": "experiments/t4_phenomenon/adapters/t4_single_gold_distinct_s44/adapter",
+    "output_dir": "experiments/t4_phenomenon/evals/t4_single_gold_distinct_s44",
+    "seed": 44,
+    "epochs": 2,
+    "lr": 0.0001
+  }
+]

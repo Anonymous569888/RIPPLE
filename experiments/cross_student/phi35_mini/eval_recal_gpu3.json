@@ -1,0 +1,11 @@
+[
+  {
+    "method": "ripple_greedy_5shot_alpha",
+    "run_id": "alloc_ripple_greedy_5shot_alpha_b20_s44",
+    "seed": 44,
+    "train_file": "experiments/cross_student/phi35_mini/plans/ripple_greedy_5shot_alpha_b20.jsonl",
+    "train_dir": "experiments/cross_student/phi35_mini/adapters/alloc_ripple_greedy_5shot_alpha_b20_s44",
+    "lora_path": "experiments/cross_student/phi35_mini/adapters/alloc_ripple_greedy_5shot_alpha_b20_s44/adapter",
+    "output_dir": "experiments/cross_student/phi35_mini/evals/alloc_ripple_greedy_5shot_alpha_b20_s44"
+  }
+]

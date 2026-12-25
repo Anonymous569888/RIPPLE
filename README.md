@@ -54,9 +54,12 @@ RIPPLE/
 │   └── processed/        # Capability graphs (G_syn, G_emp) & processed JSONL splits
 ├── experiments/
 │   ├── teacher/          # Full-pool Qwen2.5-7B-Instruct SQL predictions & error profiles
-│   ├── interventions/    # Offline intervention plan index (t5_plans_index.json)
+│   ├── t4_phenomenon/    # Seed-level SQL source-replacement evaluation summaries (101 runs)
+│   ├── interventions/    # Offline intervention plan index & 898 seed-level eval summaries
+│   ├── allocation/       # SQL val (130 runs) & locked test (131 runs) allocation summaries
 │   ├── m1_init_mastery_qwen25_3b_val/  # Initial SQL student mastery summary
-│   └── scienceqa/        # ScienceQA initial mastery, teacher summary, and audit profiles
+│   ├── scienceqa/        # ScienceQA init, teacher, phenomenon, intervention & test summaries
+│   └── cross_student/    # Phi-3.5-mini cross-family transfer & allocation eval summaries
 ├── results/
 │   ├── tables/           # Complete JSON result tables (main & supplementary experiments)
 │   ├── figures/pub/      # Publication figures (vector PDF & 300 DPI PNG)
@@ -68,11 +71,27 @@ RIPPLE/
 └── REPRODUCE.md
 ```
 
-## Quick Start
+## Quick Start & Fast Reproduction (No LLM Fine-Tuning Required)
+
+All seed-level student evaluation summaries (`summary.json`) are archived under `experiments/`, allowing reviewers to reproduce the forecasting models, correlation-loss sweeps, allocation tables, and figures on CPU or a single GPU in minutes:
 
 ```bash
 pip install -r requirements.txt
+
+# 1. Verify SQL parser, Signed Residual GATv2, and RIPPLE-Greedy / RIPPLE-IP allocators
 python -m unittest discover -s tests -v
+
+# 2. Re-train & evaluate forecasters on the 60 held-out SQL plans (Table 2, 5 GNN seeds)
+python scripts/eval_t6_unified_60plans.py
+
+# 3. Reproduce the within-capability correlation loss sweep (Table 11 & Fig. 6a-b)
+python scripts/run_supp3b_corr_sweep.py
+
+# 4. Re-aggregate locked SQL test allocation outcomes from seed-level summaries (Table 3)
+python scripts/analyze_t7_allocation.py --eval_split test --init_summary experiments/allocation/test/evals/student_init_test/summary.json
+
+# 5. Regenerate diagnostic & publication figures
+python scripts/generate_strong_accept_figures.py
 ```
 
-See [REPRODUCE.md](REPRODUCE.md) for full reproduction instructions across all stages (M1–M5, ScienceQA, and supplementary diagnostics).
+See [REPRODUCE.md](REPRODUCE.md) for full end-to-end LoRA fine-tuning and evaluation commands across all stages (M1–M5, ScienceQA, and Phi-3.5-mini transfer).

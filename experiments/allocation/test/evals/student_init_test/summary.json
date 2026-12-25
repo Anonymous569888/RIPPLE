@@ -1,0 +1,98 @@
+{
+  "engine": "vllm_0.30.0_batch",
+  "run_id": "student_init_test",
+  "model_path": "Qwen/Qwen2.5-3B-Instruct",
+  "lora_path": null,
+  "split_file": "data/processed/sql_test.jsonl",
+  "generation_sec": 15.3,
+  "num_examples": 1282,
+  "overall_ex": 0.4158,
+  "overall_correct": 533,
+  "by_dataset": {
+    "bird": {
+      "correct": 213,
+      "total": 765,
+      "ex": 0.2784
+    },
+    "spider": {
+      "correct": 320,
+      "total": 517,
+      "ex": 0.619
+    }
+  },
+  "per_node_mastery": {
+    "single_table_filter": {
+      "correct": 350,
+      "total": 946,
+      "accuracy": 0.37
+    },
+    "aggregation": {
+      "correct": 267,
+      "total": 606,
+      "accuracy": 0.4406
+    },
+    "group_by_having": {
+      "correct": 82,
+      "total": 201,
+      "accuracy": 0.408
+    },
+    "order_limit": {
+      "correct": 98,
+      "total": 277,
+      "accuracy": 0.3538
+    },
+    "multi_table_join": {
+      "correct": 255,
+      "total": 781,
+      "accuracy": 0.3265
+    },
+    "nested_subquery": {
+      "correct": 35,
+      "total": 101,
+      "accuracy": 0.3465
+    },
+    "set_operations": {
+      "correct": 16,
+      "total": 42,
+      "accuracy": 0.381
+    },
+    "string_ops": {
+      "correct": 13,
+      "total": 57,
+      "accuracy": 0.2281
+    },
+    "date_time_ops": {
+      "correct": 6,
+      "total": 61,
+      "accuracy": 0.0984
+    },
+    "conditional_expr": {
+      "correct": 11,
+      "total": 71,
+      "accuracy": 0.1549
+    },
+    "arithmetic_cast": {
+      "correct": 15,
+      "total": 109,
+      "accuracy": 0.1376
+    },
+    "distinct": {
+      "correct": 37,
+      "total": 165,
+      "accuracy": 0.2242
+    }
+  },
+  "error_categories": {
+    "correct": 533,
+    "wrong_result": 299,
+    "schema_error": 252,
+    "empty_result": 112,
+    "syntax_error": 34,
+    "function_error": 25,
+    "gold_exec_failed": 16,
+    "runtime_error": 8,
+    "timeout": 3
+  },
+  "sql_exec_sec": 55.8,
+  "git_commit": "018942c624574f3031f0432a2c1b36e72f5f7026"
+}

@@ -1,0 +1,137 @@
+{
+  "run_id": "sqa_plan_58_s42",
+  "model_path": "Qwen/Qwen2.5-3B-Instruct",
+  "lora_path": "experiments/scienceqa/interventions/adapters/sqa_plan_58_s42/adapter",
+  "split_file": "data/processed/scienceqa/sqa_validation_noimg.jsonl",
+  "num_examples": 2144,
+  "overall_acc": 0.8316,
+  "overall_correct": 1783,
+  "per_topic_mastery": {
+    "biology": {
+      "correct": 371,
+      "total": 406,
+      "accuracy": 0.9138
+    },
+    "capitalization": {
+      "correct": 26,
+      "total": 31,
+      "accuracy": 0.8387
+    },
+    "chemistry": {
+      "correct": 126,
+      "total": 136,
+      "accuracy": 0.9265
+    },
+    "civics": {
+      "correct": 10,
+      "total": 11,
+      "accuracy": 0.9091
+    },
+    "culture": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "earth-science": {
+      "correct": 64,
+      "total": 69,
+      "accuracy": 0.9275
+    },
+    "economics": {
+      "correct": 63,
+      "total": 63,
+      "accuracy": 1.0
+    },
+    "figurative-language": {
+      "correct": 212,
+      "total": 254,
+      "accuracy": 0.8346
+    },
+    "geography": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "grammar": {
+      "correct": 47,
+      "total": 69,
+      "accuracy": 0.6812
+    },
+    "literacy-in-science": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "phonological-awareness": {
+      "correct": 16,
+      "total": 28,
+      "accuracy": 0.5714
+    },
+    "physics": {
+      "correct": 199,
+      "total": 226,
+      "accuracy": 0.8805
+    },
+    "pronouns": {
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6667
+    },
+    "punctuation": {
+      "correct": 60,
+      "total": 92,
+      "accuracy": 0.6522
+    },
+    "reading-comprehension": {
+      "correct": 4,
+      "total": 9,
+      "accuracy": 0.4444
+    },
+    "reference-skills": {
+      "correct": 70,
+      "total": 139,
+      "accuracy": 0.5036
+    },
+    "science-and-engineering-practices": {
+      "correct": 52,
+      "total": 57,
+      "accuracy": 0.9123
+    },
+    "units-and-measurement": {
+      "correct": 165,
+      "total": 179,
+      "accuracy": 0.9218
+    },
+    "us-history": {
+      "correct": 9,
+      "total": 9,
+      "accuracy": 1.0
+    },
+    "verbs": {
+      "correct": 35,
+      "total": 36,
+      "accuracy": 0.9722
+    },
+    "vocabulary": {
+      "correct": 24,
+      "total": 25,
+      "accuracy": 0.96
+    },
+    "word-study": {
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "world-history": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "writing-strategies": {
+      "correct": 217,
+      "total": 291,
+      "accuracy": 0.7457
+    }
+  },
+  "generation_sec": 24.6
+}

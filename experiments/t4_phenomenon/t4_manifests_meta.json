@@ -1,0 +1,94 @@
+{
+  "n_base": 800,
+  "n_single": 200,
+  "seed": 20261124,
+  "replacement_stats": {
+    "single_table_filter": {
+      "replaced_count": 584,
+      "replaced_wrong_count": 315,
+      "replaced_error_rate": 0.5394
+    },
+    "aggregation": {
+      "replaced_count": 473,
+      "replaced_wrong_count": 248,
+      "replaced_error_rate": 0.5243
+    },
+    "group_by_having": {
+      "replaced_count": 158,
+      "replaced_wrong_count": 81,
+      "replaced_error_rate": 0.5127
+    },
+    "order_limit": {
+      "replaced_count": 193,
+      "replaced_wrong_count": 97,
+      "replaced_error_rate": 0.5026
+    },
+    "multi_table_join": {
+      "replaced_count": 522,
+      "replaced_wrong_count": 317,
+      "replaced_error_rate": 0.6073
+    },
+    "nested_subquery": {
+      "replaced_count": 128,
+      "replaced_wrong_count": 68,
+      "replaced_error_rate": 0.5312
+    },
+    "set_operations": {
+      "replaced_count": 75,
+      "replaced_wrong_count": 34,
+      "replaced_error_rate": 0.4533
+    },
+    "string_ops": {
+      "replaced_count": 110,
+      "replaced_wrong_count": 65,
+      "replaced_error_rate": 0.5909
+    },
+    "date_time_ops": {
+      "replaced_count": 83,
+      "replaced_wrong_count": 60,
+      "replaced_error_rate": 0.7229
+    },
+    "conditional_expr": {
+      "replaced_count": 130,
+      "replaced_wrong_count": 94,
+      "replaced_error_rate": 0.7231
+    },
+    "arithmetic_cast": {
+      "replaced_count": 197,
+      "replaced_wrong_count": 149,
+      "replaced_error_rate": 0.7563
+    },
+    "distinct": {
+      "replaced_count": 151,
+      "replaced_wrong_count": 79,
+      "replaced_error_rate": 0.5232
+    }
+  },
+  "plan_files": {
+    "all_gold": "experiments/t4_phenomenon/manifests/plan_all_gold.jsonl",
+    "replace_single_table_filter": "experiments/t4_phenomenon/manifests/plan_replace_single_table_filter.jsonl",
+    "replace_aggregation": "experiments/t4_phenomenon/manifests/plan_replace_aggregation.jsonl",
+    "replace_group_by_having": "experiments/t4_phenomenon/manifests/plan_replace_group_by_having.jsonl",
+    "replace_order_limit": "experiments/t4_phenomenon/manifests/plan_replace_order_limit.jsonl",
+    "replace_multi_table_join": "experiments/t4_phenomenon/manifests/plan_replace_multi_table_join.jsonl",
+    "replace_nested_subquery": "experiments/t4_phenomenon/manifests/plan_replace_nested_subquery.jsonl",
+    "replace_set_operations": "experiments/t4_phenomenon/manifests/plan_replace_set_operations.jsonl",
+    "replace_string_ops": "experiments/t4_phenomenon/manifests/plan_replace_string_ops.jsonl",
+    "replace_date_time_ops": "experiments/t4_phenomenon/manifests/plan_replace_date_time_ops.jsonl",
+    "replace_conditional_expr": "experiments/t4_phenomenon/manifests/plan_replace_conditional_expr.jsonl",
+    "replace_arithmetic_cast": "experiments/t4_phenomenon/manifests/plan_replace_arithmetic_cast.jsonl",
+    "replace_distinct": "experiments/t4_phenomenon/manifests/plan_replace_distinct.jsonl",
+    "single_gold_single_table_filter": "experiments/t4_phenomenon/manifests/plan_single_gold_single_table_filter.jsonl",
+    "single_gold_aggregation": "experiments/t4_phenomenon/manifests/plan_single_gold_aggregation.jsonl",
+    "single_gold_group_by_having": "experiments/t4_phenomenon/manifests/plan_single_gold_group_by_having.jsonl",
+    "single_gold_order_limit": "experiments/t4_phenomenon/manifests/plan_single_gold_order_limit.jsonl",
+    "single_gold_multi_table_join": "experiments/t4_phenomenon/manifests/plan_single_gold_multi_table_join.jsonl",
+    "single_gold_nested_subquery": "experiments/t4_phenomenon/manifests/plan_single_gold_nested_subquery.jsonl",
+    "single_gold_set_operations": "experiments/t4_phenomenon/manifests/plan_single_gold_set_operations.jsonl",
+    "single_gold_string_ops": "experiments/t4_phenomenon/manifests/plan_single_gold_string_ops.jsonl",
+    "single_gold_date_time_ops": "experiments/t4_phenomenon/manifests/plan_single_gold_date_time_ops.jsonl",
+    "single_gold_conditional_expr": "experiments/t4_phenomenon/manifests/plan_single_gold_conditional_expr.jsonl",
+    "single_gold_arithmetic_cast": "experiments/t4_phenomenon/manifests/plan_single_gold_arithmetic_cast.jsonl",
+    "single_gold_distinct": "experiments/t4_phenomenon/manifests/plan_single_gold_distinct.jsonl"
+  }
+}

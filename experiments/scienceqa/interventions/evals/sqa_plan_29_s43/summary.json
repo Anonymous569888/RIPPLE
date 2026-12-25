@@ -1,0 +1,137 @@
+{
+  "run_id": "sqa_plan_29_s43",
+  "model_path": "Qwen/Qwen2.5-3B-Instruct",
+  "lora_path": "experiments/scienceqa/interventions/adapters/sqa_plan_29_s43/adapter",
+  "split_file": "data/processed/scienceqa/sqa_validation_noimg.jsonl",
+  "num_examples": 2144,
+  "overall_acc": 0.826,
+  "overall_correct": 1771,
+  "per_topic_mastery": {
+    "biology": {
+      "correct": 373,
+      "total": 406,
+      "accuracy": 0.9187
+    },
+    "capitalization": {
+      "correct": 30,
+      "total": 31,
+      "accuracy": 0.9677
+    },
+    "chemistry": {
+      "correct": 114,
+      "total": 136,
+      "accuracy": 0.8382
+    },
+    "civics": {
+      "correct": 11,
+      "total": 11,
+      "accuracy": 1.0
+    },
+    "culture": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "earth-science": {
+      "correct": 64,
+      "total": 69,
+      "accuracy": 0.9275
+    },
+    "economics": {
+      "correct": 63,
+      "total": 63,
+      "accuracy": 1.0
+    },
+    "figurative-language": {
+      "correct": 217,
+      "total": 254,
+      "accuracy": 0.8543
+    },
+    "geography": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "grammar": {
+      "correct": 54,
+      "total": 69,
+      "accuracy": 0.7826
+    },
+    "literacy-in-science": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "phonological-awareness": {
+      "correct": 13,
+      "total": 28,
+      "accuracy": 0.4643
+    },
+    "physics": {
+      "correct": 207,
+      "total": 226,
+      "accuracy": 0.9159
+    },
+    "pronouns": {
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6667
+    },
+    "punctuation": {
+      "correct": 65,
+      "total": 92,
+      "accuracy": 0.7065
+    },
+    "reading-comprehension": {
+      "correct": 4,
+      "total": 9,
+      "accuracy": 0.4444
+    },
+    "reference-skills": {
+      "correct": 69,
+      "total": 139,
+      "accuracy": 0.4964
+    },
+    "science-and-engineering-practices": {
+      "correct": 53,
+      "total": 57,
+      "accuracy": 0.9298
+    },
+    "units-and-measurement": {
+      "correct": 167,
+      "total": 179,
+      "accuracy": 0.933
+    },
+    "us-history": {
+      "correct": 9,
+      "total": 9,
+      "accuracy": 1.0
+    },
+    "verbs": {
+      "correct": 30,
+      "total": 36,
+      "accuracy": 0.8333
+    },
+    "vocabulary": {
+      "correct": 20,
+      "total": 25,
+      "accuracy": 0.8
+    },
+    "word-study": {
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6667
+    },
+    "world-history": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "writing-strategies": {
+      "correct": 196,
+      "total": 291,
+      "accuracy": 0.6735
+    }
+  },
+  "generation_sec": 20.3
+}

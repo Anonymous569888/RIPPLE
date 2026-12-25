@@ -503,6 +503,6 @@ def build_figure(out_pdf, out_png):
 
 
 if __name__ == "__main__":
-    out_pdf = "paper/acl2027_v10/original_figures/framework_v3.pdf"
-    out_png = "paper/acl2027_v10/original_figures/framework_v3.png"
+    out_pdf = "results/figures/pub/fig_ripple_framework_v3.pdf"
+    out_png = "results/figures/pub/fig_ripple_framework_v3.png"
     build_figure(out_pdf, out_png)

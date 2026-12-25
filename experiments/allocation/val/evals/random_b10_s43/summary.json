@@ -1,0 +1,98 @@
+{
+  "engine": "vllm_0.30.0_batch",
+  "run_id": "random_b10_s43",
+  "model_path": "Qwen/Qwen2.5-3B-Instruct",
+  "lora_path": "experiments/allocation/val/adapters/random_b10_s43/adapter",
+  "split_file": "data/processed/sql_val.jsonl",
+  "generation_sec": 15.5,
+  "num_examples": 1283,
+  "overall_ex": 0.4614,
+  "overall_correct": 592,
+  "by_dataset": {
+    "bird": {
+      "correct": 238,
+      "total": 766,
+      "ex": 0.3107
+    },
+    "spider": {
+      "correct": 354,
+      "total": 517,
+      "ex": 0.6847
+    }
+  },
+  "per_node_mastery": {
+    "single_table_filter": {
+      "correct": 379,
+      "total": 931,
+      "accuracy": 0.4071
+    },
+    "aggregation": {
+      "correct": 281,
+      "total": 606,
+      "accuracy": 0.4637
+    },
+    "group_by_having": {
+      "correct": 86,
+      "total": 195,
+      "accuracy": 0.441
+    },
+    "order_limit": {
+      "correct": 121,
+      "total": 269,
+      "accuracy": 0.4498
+    },
+    "multi_table_join": {
+      "correct": 257,
+      "total": 764,
+      "accuracy": 0.3364
+    },
+    "nested_subquery": {
+      "correct": 33,
+      "total": 105,
+      "accuracy": 0.3143
+    },
+    "set_operations": {
+      "correct": 16,
+      "total": 41,
+      "accuracy": 0.3902
+    },
+    "string_ops": {
+      "correct": 15,
+      "total": 58,
+      "accuracy": 0.2586
+    },
+    "date_time_ops": {
+      "correct": 6,
+      "total": 62,
+      "accuracy": 0.0968
+    },
+    "conditional_expr": {
+      "correct": 10,
+      "total": 77,
+      "accuracy": 0.1299
+    },
+    "arithmetic_cast": {
+      "correct": 17,
+      "total": 119,
+      "accuracy": 0.1429
+    },
+    "distinct": {
+      "correct": 44,
+      "total": 166,
+      "accuracy": 0.2651
+    }
+  },
+  "error_categories": {
+    "correct": 592,
+    "wrong_result": 297,
+    "schema_error": 252,
+    "empty_result": 89,
+    "function_error": 18,
+    "syntax_error": 15,
+    "gold_exec_failed": 12,
+    "timeout": 5,
+    "runtime_error": 3
+  },
+  "sql_exec_sec": 58.3,
+  "git_commit": "018942c624574f3031f0432a2c1b36e72f5f7026"
+}

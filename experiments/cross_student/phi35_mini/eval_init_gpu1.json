@@ -1,0 +1,7 @@
+[
+  {
+    "run_id": "phi35_mini_init_val",
+    "lora_path": null,
+    "output_dir": "experiments/cross_student/phi35_mini/student_init_val"
+  }
+]
